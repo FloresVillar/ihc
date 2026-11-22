@@ -1,0 +1,62 @@
+[server]
+enableStaticServing = true
+address = "0.0.0.0"  # WSL: que Windows llegue por IPv4
+
+[browser]
+gatherUsageStats = false
+
+[[theme.fontFaces]]
+family = "IBMPlexSans"
+url = "app/static/IBMPlexSans-Regular.ttf"
+style = "normal"
+weight = 400
+
+[[theme.fontFaces]]
+family = "IBMPlexSans"
+url = "app/static/IBMPlexSans-Medium.ttf"
+style = "normal"
+weight = 500
+
+[[theme.fontFaces]]
+family = "IBMPlexSans"
+url = "app/static/IBMPlexSans-SemiBold.ttf"
+style = "normal"
+weight = 600
+
+[[theme.fontFaces]]
+family = "IBMPlexSans"
+url = "app/static/IBMPlexSans-Bold.ttf"
+style = "normal"
+weight = 700
+
+[[theme.fontFaces]]
+family = "IBMPlexMono"
+url = "app/static/IBMPlexMono-Regular.ttf"
+style = "normal"
+weight = 400
+
+[[theme.fontFaces]]
+family = "IBMPlexMono"
+url = "app/static/IBMPlexMono-SemiBold.ttf"
+style = "normal"
+weight = 600
+
+[theme]
+# Tema propio: cambia los valores y luego ./usar_tema.sh mi_tema + reiniciar streamlit
+primaryColor = "#9f8da7"             # botones, slider y enviar. Ej: "#ff4b4b" rojo, "#2e7d32" verde, "#9f8da7" morado
+backgroundColor = "#9f8da7"          # fondo central. Ej: "#ffffff" blanco, "#0e1117" oscuro, "#fff8e1" crema
+secondaryBackgroundColor = "#f4f6f8" # cajas de texto y selectores. Ej: "#f0f2f6" gris claro, "#262730" gris oscuro
+textColor = "#000000"                # texto. Ej: "#000000" negro, "#31333f" gris oscuro, "#fafafa" blanco (tema oscuro)
+linkColor = "#0052a3"                # enlaces. Ej: "#1565c0" azul, "#c62828" rojo
+borderColor = "#dee2e6"              # bordes. Ej: "#cccccc" gris, "#3d3d3d" oscuro
+showWidgetBorder = true              # borde en los controles. Ej: true, false
+baseRadius = "0.25rem"               # redondeo de esquinas. Ej: "0rem", "0.5rem", "1rem", "full"
+font = "IBMPlexSans"                 # fuente del texto. Ej: "IBMPlexSans", "sans-serif", "serif", "monospace"
+headingFont = "IBMPlexSans"          # fuente de títulos. Ej: "IBMPlexSans", "serif"
+codeFont = "IBMPlexMono"             # fuente de código. Ej: "IBMPlexMono", "monospace"
+codeBackgroundColor = "#f1f3f4"      # fondo del código. Ej: "#f0f2f6", "#1e1e1e"
+showSidebarBorder = true             # línea junto a la barra lateral. Ej: true, false
+
+[theme.sidebar]
+backgroundColor = "#f1f4f7"          # fondo de la barra lateral. Ej: "#e3f2fd" celeste, "#1b1f24" oscuro
+secondaryBackgroundColor = "#e8ecf1" # controles de la barra lateral. Ej: "#ffffff", "#2b2f36"
