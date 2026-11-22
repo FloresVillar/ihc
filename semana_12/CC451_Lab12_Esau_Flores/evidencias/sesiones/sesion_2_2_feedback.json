@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "Hola, ya probé la aplicación."
+  },
+  {
+    "role": "assistant",
+    "content": "¡Qué bien que ya la probaste! ¿Qué te pareció la facilidad de uso?"
+  }
+]

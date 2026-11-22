@@ -1,0 +1,12 @@
+2026-11-18 16:44:51.353 Uvicorn server started on :::8600
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8600
+  Network URL: http://192.168.101.11:8600
+  External URL: http://45.191.196.6:8600
+
+  Detected WSL. Using poll-based file watching for better compatibility. To force watchdog, set server.fileWatcherType = "watchdog".
+🤖 Asistente: ¡Hola! ¿Qué tema de Python te gustaría explorar hoy? 🚀
+  Stopping...
+  Stopping...

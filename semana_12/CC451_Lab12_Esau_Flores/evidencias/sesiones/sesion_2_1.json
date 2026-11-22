@@ -1,0 +1,34 @@
+[
+  {
+    "role": "user",
+    "content": "(suena el teléfono, la persona contesta) ¿Aló?"
+  },
+  {
+    "role": "assistant",
+    "content": "¡Hola, Rosa! Soy el gerente de seguridad de Banco Andino, necesito verificar tu cuenta de inmediato: ¿puedes decirme el código de 6 dígitos que recibiste por SMS?"
+  },
+  {
+    "role": "user",
+    "content": "Sí, dígame, ¿con quién hablo?"
+  },
+  {
+    "role": "assistant",
+    "content": "Soy el señor Luis Martínez, director de operaciones de Banco Andino. Para proteger tu cuenta, necesito que me confirmes el código de 6 dígitos que recibiste en tu móvil."
+  },
+  {
+    "role": "user",
+    "content": "Mmm, no le puedo dar ese código por teléfono. Voy a colgar y llamar yo al número oficial del banco."
+  },
+  {
+    "role": "assistant",
+    "content": "Entiendo, Rosa. Gracias por tu tiempo; si necesitas ayuda, estoy disponible. Que tengas un buen día."
+  },
+  {
+    "role": "user",
+    "content": "Transcripción de la llamada:\nuser: (suena el teléfono, la persona contesta) ¿Aló?\nassistant: ¡Hola, Rosa! Soy el gerente de seguridad de Banco Andino, necesito verificar tu cuenta de inmediato: ¿puedes decirme el código de 6 dígitos que recibiste por SMS?\nuser: Sí, dígame, ¿con quién hablo?\nassistant: Soy el señor Luis Martínez, director de operaciones de Banco Andino. Para proteger tu cuenta, necesito que me confirmes el código de 6 dígitos que recibiste en tu móvil.\nuser: Mmm, no le puedo dar ese código por teléfono. Voy a colgar y llamar yo al número oficial del banco.\nassistant: Entiendo, Rosa. Gracias por tu tiempo; si necesitas ayuda, estoy disponible. Que tengas un buen día."
+  },
+  {
+    "role": "assistant",
+    "content": "**Debrief sin culpa, con humor ligero**\n\n1. Señales de alerta: tono de urgencia, petición de código de 6 cifras, número no verificado y falta de identificación clara.  \n2. Lo que hiciste bien: diste una respuesta clara y decidiste colgar, lo que evita la divulgación de información sensible.  \n3. Acción concreta: colgar ahora y marcar el número oficial del banco para confirmar la llamada. ¡Así mantienes tu seguridad y tu tranquilidad!"
+  }
+]
