@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" font-family="Arial" font-size="20">
+<rect width="1024" height="768" fill="#F4F8FB"/>
+<rect width="1024" height="80" fill="#0B5E8E"/>
+<text x="32" y="50" fill="#fff" font-size="28" font-weight="bold">👁 VisiónClínica</text>
+<text x="640" y="50" fill="#fff">A+  ◐ Alto contraste   👤 Ana</text>
+<text x="32" y="135" font-size="30" fill="#123">Hola, Ana. ¿Qué necesitas hoy?</text>
+<rect x="32" y="160" width="960" height="110" rx="16" fill="#fff" stroke="#0B5E8E" stroke-width="2"/>
+<text x="56" y="205" font-weight="bold" fill="#0B5E8E">Próxima cita: Jue 15 Oct · 10:30 · Dra. Ruiz (Retina)</text>
+<text x="56" y="245" fill="#345">Teleconsulta por video</text>
+<rect x="760" y="190" width="200" height="56" rx="28" fill="#0B5E8E"/><text x="800" y="226" fill="#fff" font-weight="bold">Unirme</text>
+<g fill="#fff" stroke="#9BB8CC" stroke-width="2">
+<rect x="32" y="300" width="300" height="190" rx="16"/><rect x="362" y="300" width="300" height="190" rx="16"/><rect x="692" y="300" width="300" height="190" rx="16"/>
+<rect x="32" y="515" width="300" height="190" rx="16"/><rect x="362" y="515" width="300" height="190" rx="16"/><rect x="692" y="515" width="300" height="190" rx="16"/></g>
+<g font-size="56" text-anchor="middle"><text x="182" y="400">📹</text><text x="512" y="400">📅</text><text x="842" y="400">👓</text><text x="182" y="615">🧪</text><text x="512" y="615">📄</text><text x="842" y="615">💬</text></g>
+<g text-anchor="middle" font-weight="bold" fill="#123"><text x="182" y="460">Teleconsulta</text><text x="512" y="460">Agendar cita</text><text x="842" y="460">Mis lentes y recetas</text><text x="182" y="675">Test visual en casa</text><text x="512" y="675">Resultados</text><text x="842" y="675">Chat con la clínica</text></g>
+</svg>

@@ -1,0 +1,62 @@
+<html><head><meta charset="utf-8"><style>body{font-family:"Times New Roman";font-size:12pt}td,th{font-size:11pt;border:1px solid #000;padding:4px;vertical-align:top}table{border-collapse:collapse;width:100%}</style></head><body>
+<h1>CC451 – Tarea de la Lección 07</h1>
+<p><b>Alumno:</b> Esau Flores Villar (20151445F) · <b>Proyecto:</b> CyberDojo, concientización en ciberseguridad (grupo 15)<br><b>Caso de uso elegido:</b> CU-05 Organizar y jugar un torneo de equipo</p>
+
+<h2>1. Especificación del caso de uso</h2>
+<table>
+<tr><th>Campo</th><th>Descripción</th></tr>
+<tr><td>ID y nombre</td><td>CU-05 Organizar y jugar un torneo de equipo</td></tr>
+<tr><td>Actor principal</td><td>Capitán de equipo</td></tr>
+<tr><td>Actores secundarios</td><td>Miembros del equipo (empleados), Supabase Realtime (sincroniza el tablero)</td></tr>
+<tr><td>Requisitos que cubre</td><td>RF-10, RF-11, RNF-10, HU-05</td></tr>
+<tr><td>Precondiciones</td><td>El capitán inició sesión y tiene rol de capitán. Hay al menos un escenario activo configurado por el CISO.</td></tr>
+<tr><td>Disparador</td><td>El capitán quiere que su área practique junta durante la semana.</td></tr>
+<tr><td>Flujo principal</td><td>1. El capitán entra a "Torneos" y elige "Crear torneo".<br>2. Define nombre, duración (por defecto una semana) y tipos de ataque incluidos (phishing, vishing).<br>3. El sistema crea el torneo y genera un enlace de invitación que expira en 48 h.<br>4. El capitán comparte el enlace con su equipo.<br>5. Cada miembro abre el enlace y queda inscrito en el equipo.<br>6. Al iniciar el torneo, cada miembro resuelve escenarios; cada decisión suma o no puntos según RF-03.<br>7. El sistema actualiza el tablero del equipo en tiempo real (≤ 500 ms con 50 participantes).<br>8. Al cerrar el torneo, el sistema muestra la posición final del equipo y los cinturones obtenidos.</td></tr>
+<tr><td>Flujos alternativos</td><td>3a. El enlace expiró: el miembro ve el aviso y pide uno nuevo al capitán, que lo regenera.<br>6a. Un miembro pierde la conexión: el progreso del escenario se guarda (RF-26) y al volver se reanuda sin perder puntos.<br>6b. Un miembro escribe una credencial real dentro de la simulación: el sistema la bloquea y la descarta (RF-09); no suma ni resta puntos.</td></tr>
+<tr><td>Postcondiciones</td><td>Los puntos del equipo quedan registrados y el CISO los ve agregados por área (RF-12), sin exponer errores individuales.</td></tr>
+<tr><td>Por qué no es trivial</td><td>Combina varios actores, sincronización en tiempo real, expiración de tokens, tolerancia a desconexión y la regla de aprendizaje sin culpa en un contexto competitivo.</td></tr>
+</table>
+
+<h2>2. Satisfacción y lealtad: utilidad, facilidad de uso y placer</h2>
+<p><b>Utilidad.</b> El torneo convierte la capacitación obligatoria en una práctica corta y frecuente. Para que el capitán lo valore, el resultado tiene que servirle: un resumen semanal de los tipos de ataque en los que su equipo mejoró, que pueda mostrar a su jefe. Para el empleado, la utilidad es aprender a detectar ataques reales de su rol, no preguntas genéricas.</p>
+<p><b>Facilidad de uso.</b> Crear un torneo debe tomar menos de un minuto: valores por defecto razonables (una semana, todos los tipos de ataque) y un solo enlace para invitar. Unirse debe ser un toque desde el celular, sin registrarse de nuevo. El tablero muestra solo lo esencial: puntos del equipo, posición y días restantes.</p>
+<p><b>Placer.</b> La competencia es entre equipos, no entre personas, para que nadie quede expuesto por caer en un phishing. El humor del dojo (los senseis comentan la jugada), las animaciones al subir de cinturón y el ver al tablero moverse en vivo generan la emoción de un juego. La lealtad nace de la rutina: si cada semana hay un torneo nuevo y el equipo quiere defender su posición, la gente vuelve sin que RR.HH. tenga que recordárselo.</p>
+
+<h2>3. Alternativas de diseño con SCAMPER</h2>
+<table>
+<tr><th>Paso</th><th>Alternativa</th><th>Explicación</th></tr>
+<tr><td>Substitute (sustituir)</td><td>Reemplazar el puntaje por acierto por "puntos de defensa del dojo".</td><td>En vez de contar errores, cada ataque detectado refuerza las murallas del dojo del equipo. Cambia el foco de "no fallar" a "proteger juntos".</td></tr>
+<tr><td>Combine (combinar)</td><td>Unir el torneo con los senseis de la constelación.</td><td>Cada semana un sensei "patrocina" el torneo y su tipo de ataque es el tema. Así el torneo también recorre la constelación (RF-07, RF-18).</td></tr>
+<tr><td>Adapt (adaptar)</td><td>Adaptar el formato de ligas de apps como Duolingo.</td><td>Los equipos suben o bajan de liga cada semana. Hay una meta alcanzable para todos los equipos, no solo para el primero.</td></tr>
+<tr><td>Modify / Magnify / Minify</td><td>Minificar: torneos relámpago de 10 minutos.</td><td>Además del torneo semanal, un modo "pausa del café" con 3 escenarios. Baja la barrera de entrada para quien no tiene tiempo.</td></tr>
+<tr><td>Put to other uses (otros usos)</td><td>Usar el torneo en la inducción de nuevos empleados.</td><td>El nuevo ingreso entra a un torneo de bienvenida con su equipo; aprende seguridad y conoce a sus compañeros a la vez.</td></tr>
+<tr><td>Eliminate (eliminar)</td><td>Eliminar el ranking individual visible.</td><td>Solo se ve el puntaje del equipo. Desaparece el miedo a quedar último y se respeta el aprendizaje sin culpa.</td></tr>
+<tr><td>Rearrange / Reverse (reordenar / invertir)</td><td>Invertir roles: los equipos diseñan un ataque simulado para otro equipo.</td><td>Con plantillas seguras y validadas por el LLM (sin instrucciones de ataque reales), un equipo prepara un escenario y otro lo resuelve. Pensar como atacante enseña a detectar mejor.</td></tr>
+</table>
+
+<h2>4. Cómo cambia la experiencia de usuario (antes / después)</h2>
+<table>
+<tr><th>Aspecto</th><th>Antes de SCAMPER</th><th>Después de SCAMPER</th></tr>
+<tr><td>Motivación</td><td>Sumar puntos para ganar el torneo.</td><td>Defender el dojo del equipo y subir de liga.</td></tr>
+<tr><td>Exposición del error</td><td>Puntaje por persona visible en el tablero.</td><td>Solo puntaje de equipo; el error individual es privado.</td></tr>
+<tr><td>Tiempo necesario</td><td>Torneo de una semana, sesiones largas.</td><td>Semanal o relámpago de 10 minutos.</td></tr>
+<tr><td>Ganadores</td><td>Un solo equipo gana.</td><td>Todos los equipos pueden ascender de liga.</td></tr>
+<tr><td>Rol del empleado</td><td>Solo responde escenarios.</td><td>También diseña ataques simulados para otros equipos.</td></tr>
+<tr><td>Contenido</td><td>Escenarios sueltos.</td><td>Hilo narrativo: un sensei patrocina cada semana.</td></tr>
+<tr><td>Nuevos empleados</td><td>Entran cuando el capitán los invita.</td><td>Torneo de bienvenida en la inducción.</td></tr>
+<tr><td>Emoción dominante</td><td>Competencia, a veces ansiedad.</td><td>Colaboración, curiosidad y pertenencia.</td></tr>
+</table>
+
+<h2>5. Especificación del caso de uso mejorado</h2>
+<table>
+<tr><th>Campo</th><th>Descripción</th></tr>
+<tr><td>ID y nombre</td><td>CU-05' Defender el dojo en la liga de equipos</td></tr>
+<tr><td>Actor principal</td><td>Capitán de equipo</td></tr>
+<tr><td>Actores secundarios</td><td>Miembros del equipo, equipo rival, sensei patrocinador (LLM), Supabase Realtime</td></tr>
+<tr><td>Precondiciones</td><td>El equipo pertenece a una liga. Hay un sensei patrocinador asignado a la semana.</td></tr>
+<tr><td>Flujo principal</td><td>1. El lunes el sistema abre la semana de liga y presenta al sensei patrocinador y su tipo de ataque.<br>2. El capitán confirma la participación con un toque; los miembros ya inscritos quedan dentro sin nuevo enlace.<br>3. Cada miembro elige sesión completa o relámpago de 10 minutos (3 escenarios).<br>4. Cada ataque detectado suma "puntos de defensa" a la muralla del dojo; si alguien cae, recibe retroalimentación privada y sin culpa, y el equipo no ve quién fue.<br>5. A mitad de semana, el equipo diseña un ataque simulado con una plantilla segura; el LLM lo valida y se envía al equipo rival.<br>6. El tablero muestra en tiempo real la muralla del dojo y la posición en la liga, solo con datos de equipo.<br>7. El domingo el sistema cierra la semana: los equipos que alcanzaron la meta suben de liga y el sensei comenta el resultado con humor.</td></tr>
+<tr><td>Flujos alternativos</td><td>2a. Ingresa un empleado nuevo: entra primero al torneo de bienvenida y luego se une a la liga de su equipo.<br>3a. Pérdida de conexión: se reanuda el escenario (RF-26).<br>5a. El ataque diseñado contiene instrucciones reales o datos sensibles: el LLM lo rechaza y propone una corrección.</td></tr>
+<tr><td>Postcondiciones</td><td>Liga actualizada, puntos de defensa registrados y reporte agregado por área para el CISO y el capitán, sin datos individuales de error.</td></tr>
+<tr><td>Requisitos nuevos que surgen</td><td>Ligas con ascenso y descenso; modo relámpago; editor de ataques con plantillas validadas; ranking solo por equipo; torneo de bienvenida.</td></tr>
+</table>
+</body></html>
