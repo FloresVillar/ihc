@@ -1,0 +1,10 @@
+[server]
+# WSL: sin esto Streamlit escucha solo en IPv6 y el navegador de Windows no carga
+address = "0.0.0.0"
+
+[theme]
+base = "dark"
+primaryColor = "#C8553D"
+backgroundColor = "#0F1113"
+secondaryBackgroundColor = "#1A1D21"
+textColor = "#E8E6E3"

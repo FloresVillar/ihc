@@ -1,0 +1,25 @@
+Instrucciones
+Tarea Lec 10:
+Utilice google ai studio (https://aistudio.google.com) u otro proveedor similar.
+
+Desarrolle 2 ejemplos de conversaciones (Cada una de por lo menos 4 turnos) para ilustrar cada tipo de principio de desarrollo de VUI en conversaciones simuladas con LLM.
+
+Contexo 1: Asistente par a una clinica:
+Usuario1: Medico en emergencias;
+Usuario2 Paciente de la tercera edad
+
+Contexto 2: Asistente para la aplicacion de su proyecto; con 2 tipos de usuario diferentes.
+
+Para ello utilice LLM adecuadas para simular las conversaciones
+que ilustren los siguientes principios.
+
+Principio #1: Diseño de Personalidad
+Principio #2: Progressive Disclosure
+Principio #3: Confirmaciones Inteligentes
+Principio #4: Error Prevention > Error Handling
+Principio #5: Memoria Conversacional
+Principio #6: Multimodalidad Inteligente
+
+Presente el contexto (Situacion y tipo de usuario), las configuraciones de Prompts del sistema y las respuestas obtenidas.
+
+Explique por que se cumple el principio en cada caso.

@@ -1,0 +1,446 @@
+{
+  "C1-P1": {
+    "modelo": "deepseek-flash",
+    "conversacion": [
+      {
+        "role": "user",
+        "content": "Aló, señorita, ¿con quién hablo? Mi hijo me dijo que llame a este número."
+      },
+      {
+        "role": "assistant",
+        "content": "Buenos días. Le habla Clara, de la Clínica San Gabriel. ¿Cómo se llama usted, por favor?"
+      },
+      {
+        "role": "user",
+        "content": "Soy Alberto Quispe. Es que el doctor me mandó unos análisis de sangre y no sé si ya salieron."
+      },
+      {
+        "role": "assistant",
+        "content": "Gracias, don Alberto. Con gusto le ayudo. ¿Me puede dar su número de documento?"
+      },
+      {
+        "role": "user",
+        "content": "¿Y eso de la glucosa qué es? El papel dice glucosa y hemoglobina glicosilada."
+      },
+      {
+        "role": "assistant",
+        "content": "Entiendo su duda, don Alberto. La glucosa es el azúcar en la sangre. Pero yo no puedo explicarle los resultados. Solo puedo decirle si ya están listos."
+      },
+      {
+        "role": "user",
+        "content": "Ya, ya. Perdone, ¿me puede repetir qué tengo que hacer? Es que no escuché bien."
+      },
+      {
+        "role": "assistant",
+        "content": "Claro, don Alberto, sin problema. Necesito su número de documento. Con eso busco si sus análisis ya están listos."
+      }
+    ]
+  },
+  "C1-P2": {
+    "modelo": "deepseek-flash",
+    "conversacion": [
+      {
+        "role": "user",
+        "content": "Paciente adulto, anafilaxia por picadura, hipotenso. ¿Qué hago primero?"
+      },
+      {
+        "role": "assistant",
+        "content": "Adrenalina intramuscular ya: 0,5 mg en cara anterolateral del muslo, y repite a los 5 minutos si sigue hipotenso. Simultáneamente ponlo en decúbito supino con piernas elevadas y oxígeno de alto flujo.\n\n¿Le doy el esquema de fluidos?"
+      },
+      {
+        "role": "user",
+        "content": "Hecho. ¿Qué sigue?"
+      },
+      {
+        "role": "assistant",
+        "content": "Cristaloides en bolo rápido: 500 a 1000 ml de solución salina en los primeros minutos, y repite según respuesta de presión. Si la hipotensión persiste tras dos bolos y adrenalina repetida, es anafilaxia refractaria.\n\n¿Paso a segunda línea con antihistamínicos y corticoides?"
+      },
+      {
+        "role": "user",
+        "content": "Ya tiene vía. No mejora la presión después de cinco minutos."
+      },
+      {
+        "role": "assistant",
+        "content": "Segunda dosis de adrenalina 0,5 mg intramuscular ahora, y considera infusión de adrenalina si sigue hipotenso tras esta. Suma un segundo acceso venoso y sigue con cristaloides a presión.\n\n¿Quiere el esquema de infusión de adrenalina?"
+      },
+      {
+        "role": "user",
+        "content": "Dame el detalle completo de la infusión de adrenalina."
+      },
+      {
+        "role": "assistant",
+        "content": "Infusión de adrenalina: diluye 1 mg en 1000 ml de solución salina, queda a 1 microgramo por ml, y titula desde 0,05 a 0,1 microgramos por kilo por minuto según presión, subiendo de a 0,05 cada pocos minutos hasta respuesta. Monitoriza presión, frecuencia cardíaca y ritmo de forma continua, y ten en cuenta que la vía central es preferible si la perfusión periférica es mala. Recuerda que la decisión final de dosis y titulación es tuya.\n\n¿Quiere el manejo de la vía aérea y el criterio de observación posterior?"
+      }
+    ]
+  },
+  "C1-P3": {
+    "modelo": "deepseek-flash",
+    "conversacion": [
+      {
+        "role": "user",
+        "content": "¿Hay camas libres en observación?"
+      },
+      {
+        "role": "assistant",
+        "content": "Sí. Hay dos camas libres en observación: la 2 y la 9. El resto están ocupadas."
+      },
+      {
+        "role": "user",
+        "content": "Pásame el potasio del paciente de la cama 4, Jorge Salinas."
+      },
+      {
+        "role": "assistant",
+        "content": "El potasio de Jorge Salinas, cama 4, de hoy a las 06:00 es de tres coma uno mEq/L."
+      },
+      {
+        "role": "user",
+        "content": "Indica cloruro de potasio cuarenta miliequivalentes endovenoso en una hora para Salinas."
+      },
+      {
+        "role": "assistant",
+        "content": "No registro esa orden sin confirmación explícita. Además, la dosis está fuera del rango habitual y es un medicamento de alto riesgo, por lo que debe revisarse.\n\nPedido: cloruro de potasio, cuarenta miliequivalentes, vía endovenosa, en una hora, para Jorge Salinas, cama 4. Repito la cifra crítica: cuarenta, cuatro cero miliequivalentes en una hora.\n\nSi desea proceder, diga \"confirmo\"."
+      },
+      {
+        "role": "user",
+        "content": "Confirmo, pero que sea en cuatro horas, no en una."
+      },
+      {
+        "role": "assistant",
+        "content": "Confirmado. Registro la orden: cloruro de potasio, cuarenta miliequivalentes, vía endovenosa, en cuatro horas, para Jorge Salinas, cama 4. Cifra crítica: cuarenta, cuatro cero miliequivalentes. Orden registrada."
+      }
+    ]
+  },
+  "C1-P4": {
+    "modelo": "deepseek-flash",
+    "conversacion": [
+      {
+        "role": "user",
+        "content": "Buenas, quiero sacar cita para mi análisis de sangre, el de la glucosa. Para el martes."
+      },
+      {
+        "role": "assistant",
+        "content": "Buenos días, con gusto le ayudo. Solo un momento: cuando dice \"el martes\", ¿se refiere a mañana martes 10 de noviembre, o al martes de la próxima semana, el 17 de noviembre?"
+      },
+      {
+        "role": "user",
+        "content": "El de la próxima semana. Pero en la tarde, que en la mañana mi hija no me puede llevar."
+      },
+      {
+        "role": "assistant",
+        "content": "Le comento algo importante antes de reservar: el laboratorio de análisis de sangre solo atiende de 7:00 a 10:00 de la mañana, así que en la tarde no es posible. Además, el análisis de glucosa requiere 8 horas de ayuno.\n\nLe propongo dos opciones para el martes 17 de noviembre: a las 7:00 de la mañana o a las 9:00 de la mañana. ¿Cuál le acomoda mejor?"
+      },
+      {
+        "role": "user",
+        "content": "Ay, no sabía lo del ayuno. Bueno, entonces en la mañana, que me lleve mi nieto. ¿A las siete?"
+      },
+      {
+        "role": "assistant",
+        "content": "Perfecto, queda para el martes 17 de noviembre a las 7:00 de la mañana. Una pregunta, ¿usted toma alguna medicina en la mañana?"
+      },
+      {
+        "role": "user",
+        "content": "Y yo tomo mi pastilla de la presión todas las mañanas, ¿eso no importa?"
+      },
+      {
+        "role": "assistant",
+        "content": "Sobre eso no puedo indicarle nada; lo mejor es que le pregunte a su médico si debe tomar esa pastilla antes del análisis. Él es quien mejor puede orientarla.\n\nEntonces le repito todo: su cita es el martes 17 de noviembre a las 7:00 de la mañana en el laboratorio de la Clínica San Gabriel, con 8 horas de ayuno, y recuerde preguntarle a su médico por su pastilla de la presión. ¿Está todo bien así?"
+      }
+    ]
+  },
+  "C1-P5": {
+    "modelo": "deepseek-flash",
+    "conversacion": [
+      {
+        "role": "user",
+        "content": "Recibo el turno. ¿Qué tengo pendiente de la cama 7?"
+      },
+      {
+        "role": "assistant",
+        "content": "Pendiente de la cama 7, Rosa Huamán, 64 años: la segunda troponina a las 22:00. La primera, a las 19:00, salió en 12, normal, y el ECG no mostró cambios agudos. Ya recibió aspirina 300 a las 19:10. Alergia registrada a penicilina."
+      },
+      {
+        "role": "user",
+        "content": "Ya salió la segunda troponina: 48. ¿Cómo va comparado con la primera?"
+      },
+      {
+        "role": "assistant",
+        "content": "Subió: de 12 a 48 ng/L. Es un ascenso claro respecto a la primera, con el ECG aún sin cambios agudos, así que el cuadro sugiere daño miocárdico en evolución. Queda a tu criterio el manejo; yo lo registro."
+      },
+      {
+        "role": "user",
+        "content": "La paciente ahora tiene fiebre y sospecho una infección urinaria. Indica amoxicilina con ácido clavulánico."
+      },
+      {
+        "role": "assistant",
+        "content": "Antes de registrar: la paciente tiene alergia a penicilina documentada, y la amoxicilina con ácido clavulánico es una penicilina, así que hay conflicto. ¿Confirmas que la alergia es real o la descartas? Y si la mantienes, ¿qué alternativa indicas?"
+      },
+      {
+        "role": "user",
+        "content": "Ok, cambia a lo que sugieres. Y recuérdame a qué hora fue lo de la aspirina para ponerlo en la nota."
+      },
+      {
+        "role": "assistant",
+        "content": "No puedo sugerir ni cambiar el antibiótico: eso lo decides tú. Si la alergia a penicilina sigue vigente, necesito que me digas el fármaco alternativo concreto y la dosis para registrarlo. La aspirina 300 mg fue a las 19:10."
+      }
+    ]
+  },
+  "C1-P6": {
+    "modelo": "deepseek-flash",
+    "conversacion": [
+      {
+        "role": "user",
+        "content": "Clara, ¿a qué hora es mi cita de mañana?"
+      },
+      {
+        "role": "assistant",
+        "content": "VOZ: Mañana martes 10 de noviembre, su cita es a las diez y media de la mañana, don Alberto.\n\nPANTALLA: MAÑANA MARTES 10 DE NOVIEMBRE — 10:30 a. m.\n[Recordarme la cita]"
+      },
+      {
+        "role": "user",
+        "content": "¿Y dónde queda el consultorio? Siempre me pierdo en esa clínica."
+      },
+      {
+        "role": "assistant",
+        "content": "VOZ: No se preocupe, don Alberto, se lo explico paso a paso. Es el consultorio doscientos cuatro, en el segundo piso de la sede principal. Al entrar, el ascensor queda a su izquierda.\n\nPANTALLA: Consultorio 204 — Segundo piso\nAscensor: a la izquierda de la entrada\n[Ver el paso a paso]"
+      },
+      {
+        "role": "user",
+        "content": "No veo bien el número de la pantalla, ¿me lo lee?"
+      },
+      {
+        "role": "assistant",
+        "content": "VOZ: Claro que sí, don Alberto, se lo leo despacio. Consultorio dos, cero, cuatro. Segundo piso de la sede principal. El ascensor está a la izquierda de la entrada.\n\nPANTALLA: Consultorio 204 — Segundo piso\nAscensor: a la izquierda de la entrada"
+      },
+      {
+        "role": "user",
+        "content": "Gracias. ¿Me puede recordar mis pastillas de hoy? Me las mandó el doctor la semana pasada: losartán en la mañana y metformina con el almuerzo y la cena."
+      },
+      {
+        "role": "assistant",
+        "content": "VOZ: Don Alberto, sobre sus pastillas: solo tengo anotada su cita de mañana, así que no puedo confirmarle los horarios ni las dosis. Lo que sí puedo hacer es dejar anotado lo que usted me dice, para que lo revise con la Dra. Paredes mañana o con su farmacéutico.\n\nPANTALLA: Pastillas (según lo que usted me dijo):\n• Losartán — en la mañana\n• Metformina — con el almuerzo y la cena\n⚠ Confirmar con la Dra. Paredes\n[Anotar para la cita]"
+      }
+    ]
+  },
+  "C2-P1": {
+    "modelo": "deepseek-flash",
+    "conversacion": [
+      {
+        "role": "user",
+        "content": "Hola. Mi jefe me inscribió aquí, pero la verdad yo no soy de jueguitos. Soy contadora."
+      },
+      {
+        "role": "assistant",
+        "content": "Bienvenida al dojo, contadora. No es un jueguito: es práctica, como repetir asientos hasta que salen solos. Su ojo para los detalles es justo lo que un ciberdelincuente no espera."
+      },
+      {
+        "role": "user",
+        "content": "¿Y si me equivoco? No quiero que mi jefe vea que caí en un engaño."
+      },
+      {
+        "role": "assistant",
+        "content": "El error es parte del entrenamiento, se lo digo en serio. Aquí nadie ve sus caídas como fracaso, sino como cinturón que se gana. Practicar en el dojo es mejor que fallar con un correo real en su escritorio."
+      },
+      {
+        "role": "user",
+        "content": "Bueno, a ver. ¿Qué tipo de casos me van a tocar?"
+      },
+      {
+        "role": "assistant",
+        "content": "Casos como los que llegan a su bandeja: una factura con datos de pago cambiados, un proveedor que pide transferencia urgente. Su rol de contadora es el más apetecido por los estafadores, así que entrenaremos ese ojo. Empecemos cuando usted quiera."
+      },
+      {
+        "role": "user",
+        "content": "Uy, justo la semana pasada me llegó un correo raro de un proveedor que cambió de cuenta. Lo pagué igual."
+      },
+      {
+        "role": "assistant",
+        "content": "Respire, no hay culpa aquí: eso mismo entrenamos y por eso está en el dojo. Ese cambio de cuenta sin verificación es un clásico; la próxima vez, una llamada al proveedor por un número conocido lo desarma. Ese es el equilibrio que buscamos."
+      }
+    ]
+  },
+  "C2-P2": {
+    "modelo": "deepseek-flash",
+    "conversacion": [
+      {
+        "role": "user",
+        "content": "¿Cómo vamos este mes con la capacitación?"
+      },
+      {
+        "role": "assistant",
+        "content": "Buenas noticias: la detección de phishing subió de 54% a 71% y vishing de 40% a 58% en el último mes. ¿Quiere el detalle por rol?"
+      },
+      {
+        "role": "user",
+        "content": "Sí, por rol."
+      },
+      {
+        "role": "assistant",
+        "content": "Recepción es el más bajo con 63%, falla en llamadas de falsos gerentes; contabilidad 70%, falla en cambios de cuenta bancaria de proveedores; desarrollo 82%, falla en dependencias falsas. ¿Quiere saber de los inactivos?"
+      },
+      {
+        "role": "user",
+        "content": "¿Qué pasa con recepción?"
+      },
+      {
+        "role": "assistant",
+        "content": "Recepción tiene el desempeño más bajo, 63%, y su punto débil son las llamadas de falsos gerentes. Además, 4 de los 7 inactivos son de ese equipo. ¿Quiere el panorama completo?"
+      },
+      {
+        "role": "user",
+        "content": "Dame todo el detalle para el informe de gerencia."
+      },
+      {
+        "role": "assistant",
+        "content": "Resumen del mes: 42 colaboradores inscritos, 35 activos. La detección de phishing subió de 54% a 71% y la de vishing de 40% a 58%. Por rol: recepción 63%, el más bajo, falla en llamadas de falsos gerentes; contabilidad 70%, falla en cambios de cuenta bancaria de proveedores; desarrollo 82%, falla en dependencias falsas. Hay 7 inactivos: 4 de recepción, 2 de ventas y 1 de contabilidad. La prioridad sería reforzar recepción, tanto en simulación de llamadas como en reactivar a los inactivos."
+      }
+    ]
+  },
+  "C2-P3": {
+    "modelo": "deepseek-flash",
+    "conversacion": [
+      {
+        "role": "user",
+        "content": "Cámbiale el nombre a la sala de Contabilidad Q3, ahora se llama Contabilidad Q4."
+      },
+      {
+        "role": "assistant",
+        "content": "Listo, la sala ahora se llama Contabilidad Q4. Sigue con sus 9 colaboradores y los 48 combates de historial intactos."
+      },
+      {
+        "role": "user",
+        "content": "Programa el recordatorio semanal para los lunes a las nueve."
+      },
+      {
+        "role": "assistant",
+        "content": "Listo, recordatorio semanal programado para los lunes a las nueve en la sala Contabilidad Q4."
+      },
+      {
+        "role": "user",
+        "content": "Elimina la sala Contabilidad Q4."
+      },
+      {
+        "role": "assistant",
+        "content": "Eso no lo puedo hacer sin tu confirmación. Eliminar la sala Contabilidad Q4 borra los 48 combates de historial de forma irreversible y afecta a los 9 colaboradores que están en ella. Si quieres, puedo archivarla en vez de eliminarla, y así se conserva todo y se puede recuperar. Si de verdad quieres eliminarla, dime \"confirmo\" y lo hago."
+      },
+      {
+        "role": "user",
+        "content": "Mejor archívala."
+      },
+      {
+        "role": "assistant",
+        "content": "Hecho, la sala Contabilidad Q4 queda archivada. Se conservan los 9 colaboradores y los 48 combates de historial, y puedes restaurarla cuando quieras."
+      }
+    ]
+  },
+  "C2-P4": {
+    "modelo": "deepseek-flash",
+    "conversacion": [
+      {
+        "role": "user",
+        "content": "Crea un torneo de fin de año desde el 1 de noviembre hasta fin de mes."
+      },
+      {
+        "role": "assistant",
+        "content": "No puedo: el 1 de noviembre de 2026 ya pasó (hoy es lunes 9 de noviembre) y además un torneo dura como máximo 14 días, no un mes entero. ¿Te sirve del 16 al 30 de noviembre, o prefieres diciembre, por ejemplo del 1 al 14?"
+      },
+      {
+        "role": "user",
+        "content": "Ah, cierto. Desde el lunes que viene, por dos semanas."
+      },
+      {
+        "role": "assistant",
+        "content": "El lunes que viene es el 16 de noviembre y dos semanas serían hasta el 29 de noviembre: son 14 días, justo el máximo, así que entra. ¿Qué roles incluyo?"
+      },
+      {
+        "role": "user",
+        "content": "Que participen contabilidad, recepción y ventas. Y publica los escenarios de una vez, que no tengo tiempo de revisarlos."
+      },
+      {
+        "role": "assistant",
+        "content": "Dos cosas antes de crear. Ventas aún no tiene escenarios propios, solo los generales: puedo incluirlos con escenarios generales o dejarlos fuera. Y no puedo publicar sin revisión, pero sí hacer una revisión rápida para que salga hoy. ¿Ventas con generales o fuera, y hacemos la revisión rápida?"
+      },
+      {
+        "role": "user",
+        "content": "Ok, incluye ventas con los generales y hazme la revisión rápida."
+      },
+      {
+        "role": "assistant",
+        "content": "Perfecto. Configuración final: torneo del 16 al 29 de noviembre, con contabilidad, recepción y ventas usando escenarios generales, y revisión rápida antes de publicar. Lo creo así."
+      }
+    ]
+  },
+  "C2-P5": {
+    "modelo": "deepseek-flash",
+    "conversacion": [
+      {
+        "role": "user",
+        "content": "Hola, Sensei. Ya volví."
+      },
+      {
+        "role": "assistant",
+        "content": "Hola, Rosa. Me alegra tenerla de vuelta en el dojo. La última vez quedó pendiente practicar cómo revisar el dominio del remitente antes de confiar en un correo. ¿Empezamos por ahí hoy?"
+      },
+      {
+        "role": "user",
+        "content": "Sí, me acuerdo, fue lo del proveedor. ¿Qué debí revisar?"
+      },
+      {
+        "role": "assistant",
+        "content": "Debía mirar el dominio del remitente con calma antes de responder, porque el proveedor falso usaba uno parecido pero no idéntico al real. La clave es comparar letra por letra con el correo que ya tiene guardado de ese proveedor. ¿Quiere que practiquemos con un ejemplo ahora?"
+      },
+      {
+        "role": "user",
+        "content": "Ya. ¿Y me puede dar uno parecido para practicar?"
+      },
+      {
+        "role": "assistant",
+        "content": "Claro, Rosa. Imagine que recibe un correo de \"pagos@proveedor-sa.com\" cuando el suyo real es \"pagos@proveedorsa.com\", con guion de más. ¿Qué haría usted al notar esa diferencia?"
+      },
+      {
+        "role": "user",
+        "content": "Revisé el remitente y dice pagos@proveedor-kallpa.test, pero nuestro proveedor es kallpa.com.pe. Lo reporto."
+      },
+      {
+        "role": "assistant",
+        "content": "Excelente, Rosa, esa es justo la respuesta correcta: notó la diferencia y reportó en vez de responder. Así se evita caer en el cambio de cuenta bancaria. ¿Practicamos una más o lo dejamos aquí por hoy?"
+      }
+    ]
+  },
+  "C2-P6": {
+    "modelo": "deepseek-flash",
+    "conversacion": [
+      {
+        "role": "user",
+        "content": "Estoy en la oficina, no puedo hablar fuerte. ¿Puedo hacer el combate igual?"
+      },
+      {
+        "role": "assistant",
+        "content": "VOZ: Claro que sí, Rosa. Puede responder escribiendo en el chat, sin hablar en voz alta.\n\nPANTALLA: Modo silencioso activado. Responda por texto cuando quiera. Elementos disponibles en esta llamada: [Ver número que llama] [Registrar lo que escucho] [Pedir pausa]. Cuando quiera, toque [Ver número que llama] y compare usted misma."
+      },
+      {
+        "role": "user",
+        "content": "Ya empezó la llamada. El señor dice que es del banco y que confirme la transferencia."
+      },
+      {
+        "role": "assistant",
+        "content": "VOZ: Bien, Rosa. Antes de confirmar nada, tómese su tiempo. Nadie debe apurarla.\n\nPANTALLA: No confirme todavía. Pasos sugeridos: 1) Toque [Ver número que llama] y anote el número. 2) Toque [Registrar lo que escucho] para guardar el monto y lo que le piden. 3) Compare usted misma el número con el del banco: (01) 311-9000. ¿Qué número le aparece en pantalla?"
+      },
+      {
+        "role": "user",
+        "content": "No sé si es el número del banco. ¿Cómo lo reviso?"
+      },
+      {
+        "role": "assistant",
+        "content": "VOZ: No se lo digo yo, Rosa: compárelo usted misma. Mire el número que aparece y contrástelo con el del banco.\n\nPANTALLA: Comparación a su cargo. Número oficial del banco: (01) 311-9000. Toque [Ver número que llama] y escriba aquí los dígitos que ve. Le ayudo a leerlos, pero la comparación la hace usted. ¿Qué número aparece?"
+      },
+      {
+        "role": "user",
+        "content": "No son iguales. Escribo: no voy a dar ningún dato, voy a llamar yo al banco."
+      },
+      {
+        "role": "assistant",
+        "content": "VOZ: Muy bien, Rosa. Esa es la decisión correcta: usted llama, no ellos. Mantenga la calma y no comparta nada.\n\nPANTALLA: Acción registrada: usted no dio datos y decidió llamar por su cuenta. Marque al número oficial (01) 311-9000 desde su teléfono. Sugerencia: no devuelva la llamada al número entrante. ¿Desea que registremos el número que le llamó para reportarlo?"
+      }
+    ]
+  }
+}
