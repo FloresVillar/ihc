@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CyberDojo · Constelación de la ciberseguridad</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/",
+      "d3": "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <header id="titulo">
+    <h1>CyberDojo</h1>
+    <p>Constelación de la ciberseguridad, 1939–2019. Cada vuelta de la espiral son 20 años.</p>
+  </header>
+
+  <aside id="controles">
+    <label class="campo">
+      <span>Buscar</span>
+      <input id="buscar" type="search" placeholder="Nombre, año o palabra (p. ej. 1988, phishing)" autocomplete="off">
+    </label>
+    <ul id="resultados-busqueda" hidden></ul>
+
+    <div class="campo">
+      <span>Categorías</span>
+      <div id="filtros"></div>
+    </div>
+
+    <button id="toggle-conexiones" type="button" aria-pressed="false">Mostrar todas las conexiones</button>
+    <button id="reset-camara" type="button">Volver a la vista general</button>
+    <p class="ayuda">Arrastra para rotar · rueda para zoom · clic derecho para desplazar.
+      Al acercarte a un nodo aparecen sus conexiones causales. Los nodos con anillo son senseis: haz clic para entrenar con ellos.</p>
+  </aside>
+
+  <div id="tooltip" role="tooltip" hidden></div>
+  <div id="aviso" hidden></div>
+
+  <section id="chat-panel" aria-label="Conversación con el sensei">
+    <header class="chat-header">
+      <div id="chat-avatar" aria-hidden="true"></div>
+      <div>
+        <h2 id="chat-name"></h2>
+        <p id="chat-sub"></p>
+      </div>
+      <button id="chat-close" type="button" aria-label="Cerrar conversación">✕</button>
+    </header>
+    <div id="chat-messages" aria-live="polite"></div>
+    <div class="chat-opciones">
+      <label><input id="tts-toggle" type="checkbox"> Leer respuestas en voz alta</label>
+      <label>Tu rol <select id="rol"></select></label>
+      <label>Temperatura <input id="temp" type="range" min="0" max="1.5" step="0.1" value="0.7"> <output id="temp-val">0.7</output></label>
+    </div>
+    <form id="chat-form" class="chat-input">
+      <button id="chat-mic" type="button" aria-label="Dictar pregunta" title="Dictar pregunta">🎤</button>
+      <input id="chat-input" type="text" placeholder="Escribe o dicta tu pregunta…" autocomplete="off">
+      <button id="chat-send" type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

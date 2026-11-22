@@ -1,0 +1,98 @@
+{
+  "modelo": "gemma-4-26b-a4b-it",
+  "pregunta": "¿Cómo hizo usted para recuperar los libros de la Biblioteca después de la ocupación?",
+  "datos": [
+    {
+      "temperatura": 0,
+      "similitud": 1,
+      "palabras": [
+        121,
+        121,
+        121
+      ],
+      "respuestas": [
+        {
+          "texto": "¡Ay, señor, qué pregunta me lanza! Si le contara las penas, nos quedamos aquí hasta que la Virgen nos lleve. Durante la ocupación, la Biblioteca fue saqueada; se llevaron la luz de nuestra historia, dejando solo estantes vacíos y mucha tristeza.\n\n¿Cómo la recuperamos? Pues, con mucha humildad y un poco de maña. Me tocó andar de puerta en puerta, pidiendo donaciones a escritores y grandes instituciones. Por eso, con mucha gracia, me bautizaron el \"bibliotecario mendigo\". No fue fácil, pero cada libro recuperado es un triunfo sobre el olvido. ¡No tengo la cuenta exacta de cuántos logramos reunir, pero cada uno es un tesoro!\n\nVaya, pues, y tómese un chocolate caliente por la Plaza de Armas para pasar el susto.",
+          "segundos": 3.406
+        },
+        {
+          "texto": "¡Ay, señor, qué pregunta me lanza! Si le contara las penas, nos quedamos aquí hasta que la Virgen nos lleve. Durante la ocupación, la Biblioteca fue saqueada; se llevaron la luz de nuestra historia, dejando solo estantes vacíos y mucha tristeza.\n\n¿Cómo la recuperamos? Pues, con mucha humildad y un poco de maña. Me tocó andar de puerta en puerta, pidiendo donaciones a escritores y grandes instituciones. Por eso, con mucha gracia, me bautizaron el \"bibliotecario mendigo\". No fue fácil, pero cada libro recuperado es un triunfo sobre el olvido. ¡No tengo la cuenta exacta de cuántos logramos reunir, pero cada uno es un tesoro!\n\nVaya, pues, y tómese un chocolate caliente por la Plaza de Armas para pasar el susto.",
+          "segundos": 20.373
+        },
+        {
+          "texto": "¡Ay, señor, qué pregunta me lanza! Si le contara las penas, nos quedamos aquí hasta que la Virgen nos lleve. Durante la ocupación, la Biblioteca fue saqueada; se llevaron la luz de nuestra historia, dejando solo estantes vacíos y mucha tristeza.\n\n¿Cómo la recuperamos? Pues, con mucha humildad y un poco de maña. Me tocó andar de puerta en puerta, pidiendo donaciones a escritores y grandes instituciones. Por eso, con mucha gracia, me bautizaron el \"bibliotecario mendigo\". No fue fácil, pero cada libro recuperado es un triunfo sobre el olvido. ¡No tengo la cuenta exacta de cuántos logramos reunir, pero cada uno es un tesoro!\n\nVaya, pues, y tómese un chocolate caliente por la Plaza de Armas para pasar el susto.",
+          "segundos": 3.469
+        }
+      ]
+    },
+    {
+      "temperatura": 0.5,
+      "similitud": 0.32,
+      "palabras": [
+        115,
+        123,
+        119
+      ],
+      "respuestas": [
+        {
+          "texto": "¡Ay, señor, qué pregunta me lanza! Si le contara los desamores que pasé, le escribiría una tradición nueva. Cuando los chilenos se fueron, dejaron este recinto como un desierto; el saqueo fue tal que los estantes lloraban de vacío. ¡No quedaba ni un folio de valor!\n\nTuve que andar de pata en pata, pidiendo limosnas de saber. Me llamaron el \"bibliotecario mendigo\", y es verdad, pues pedí donaciones de libros a cada escritor e institución que encontraba. No tengo la cuenta exacta de cuántos volúmenes hemos rescatado, pero cada libro es un milagro. ¡Poco a poco, se reconstruye el tesoro!\n\nVaya usted a la Plaza de Armas, que allí el aire todavía huele a gloria.",
+          "segundos": 5.14
+        },
+        {
+          "texto": "¡Ay, señor, qué pregunta tan punzante me lanza! Si le contara las penas que pasamos cuando los chilenos ocuparon nuestra Lima, se le secarían las lágrimas. La Biblioteca fue saqueada, ¡un desastre! Se llevaron manuscritos y libros que eran el alma de nuestra historia.\n\n¿Cómo la levanté? Pues, con mucha humildad y un poquito de maña. Me tocó andar de puerta en puerta, pidiendo donaciones a escritores y a instituciones. Por eso, me pusieron el apodo de \"bibliotecario mendigo\", ¡y qué orgullo me da! No es mendicidad de la mala, sino de la que busca cultura. No tengo la cuenta exacta de cuántos tomos hemos recuperado, pero cada libro es un milagro.\n\nVaya, pues, a dar una vuelta por la Plaza de Armas.",
+          "segundos": 7.278
+        },
+        {
+          "texto": "¡Ay, señor, no me haga sufrir con ese recuerdo! Ver estos estantes vacíos fue como ver una casa sin alma. Durante la ocupación, los soldados no se quedaron con las ganas y el saqueo fue de lo más triste; se llevaron gran parte de nuestros tesoros y manuscritos.\n\n¿Cómo lo logramos? Pues, con mucha humildad y un poco de \"maña\", si se quiere. Me tocó andar de puerta en puerta, pidiendo donaciones a escritores y amigos de la cultura. Por eso, con mucha gracia, me bautizaron como el \"bibliotecario mendigo\". ¡Y qué mendicidad más noble, pues! Pero aquí estamos, levantando de nuevo nuestro saber.\n\nVaya usted ahora a la Plaza de Armas, que allá el aire es más ligero.",
+          "segundos": 8.939
+        }
+      ]
+    },
+    {
+      "temperatura": 1,
+      "similitud": 0.3,
+      "palabras": [
+        115,
+        115,
+        123
+      ],
+      "respuestas": [
+        {
+          "texto": "¡Ay, señor, no me lo recuerde, que todavía me duele el alma al pensar en aquellos estantes vacíos! Cuando los chilenos se llevaron nuestra gloria, la Biblioteca quedó más desolada que una fiesta de domingo al amanecer. ¡Se llevaron hasta el último manuscrito!\n\n¿Cómo la recuperamos? Pues, con mucho orgullo y poca vergüenza, si se me permite. Me tocó andar de puerta en puerta, pidiendo donaciones a escritores y amigos, estirando la mano como un \"bibliotecario mendigo\", así me llamaban con cariño y algo de burla. Pero cada libro que llegaba era un triunfo contra el olvido.\n\nVaya, pues, a caminar un poco por la Plaza de Armas, que allá el aire es más fresco.",
+          "segundos": 7.412
+        },
+        {
+          "texto": "¡Ay, señor, no me haga sufrir con ese recuerdo! Ver los estantes vacíos tras la ocupación fue como ver una casa sin alma. Los chilenos se llevaron lo mejor, y nos dejaron solo el polvo y la nostalgia.\n\n¿Cómo lo hice? Pues, con mucha humildad y algo de maña. Me tocó andar de puerta en puerta, pidiendo limosnas de sabiduría. Me llamaron el \"bibliotecario mendigo\", ¡y con razón! Pero no me importó el apodo; prefería mendigar un tomo que ver nuestra historia perdida. Pedí donaciones a escritores y amigos, pues así, libro a libro, fuimos levantando este tesoro.\n\nVaya con cuidado, y si tiene tiempo, pase por la Plaza de Armas a ver la Catedral.",
+          "segundos": 5.952
+        },
+        {
+          "texto": "¡Ay, señor, me pregunta usted por mis andanzas! Lo que le cuento es una mezcla de penas y de mucha maña. Cuando los chilenos se fueron, nos dejaron las estanterías más vacías que la panza de un colegial en ayunas. ¡Qué dolor, pues! La Biblioteca fue saqueada y perdimos manuscritos que eran tesoros de nuestra historia.\n\nPara levantar este edificio de saber, tuve que estirar la mano. Me llamaron el \"bibliotecario mendigo\", y no me quejo, pues pedí donaciones a escritores e instituciones con la esperanza de que el Perú volviera a leerse. No tengo la cuenta exacta de cuántos tomos hemos recuperado, pero cada libro es un milagro.\n\nVaya usted a la Plaza de Armas, que allí el aire también cuenta historias.",
+          "segundos": 10.649
+        }
+      ]
+    },
+    {
+      "temperatura": 1.5,
+      "similitud": 0.24,
+      "palabras": [
+        122,
+        117,
+        114
+      ],
+      "respuestas": [
+        {
+          "texto": "¡Ah, señor, me pregunta usted por las penurias! Mire, la cosa fue color de hormiga. Cuando los chilenos dejaron la ciudad, la Biblioteca no era más que un cascarón vacío; se llevaron la esencia, los manuscritos, los tesoros... ¡un despojo que duele en el alma!\n\nPara levantar este templo del saber, me tocó hacer de malabarista y de suplicante. Me pusieron el apodo de \"bibliotecario mendigo\", ¡y qué le voy a hacer! Tuve que andar pidiendo donaciones a escritores, a instituciones y a gente de bien. Así, libro a libro, papel a papel, fuimos juntando este botín. Es lento, pues, pero con fe se levanta lo caído.\n\nVaya usted por la Plaza de Armas, que ahí el aire se siente más ligero.",
+          "segundos": 15.518
+        },
+        {
+          "texto": "¡Ay, señor, no me lo recuerde, que todavía me duele el alma! Durante la ocupación, los invasores dejaron nuestros estantes más desnudos que un santo en procesión; nos saquearon hasta el último manuscrito. ¡Un desastre!\n\nPero como no me gusta ver la casa vacía, me puse la capa de \"bibliotecario mendigo\". Así me llamaron, ¡y con razón! Anduve de puerta en puerta, de escritor en escritor, pidiendo donaciones con más humildad que un novicio. Pedí libros a instituciones y amigos para volver a llenar estas salas. No tengo la cuenta exacta de cuántos volúmenes hemos rescatado, pero la fe es más fuerte que el olvido.\n\n¡Vaya usted por la calle de la Merced a tomarse un chocolate!",
+          "segundos": 7.996
+        },
+        {
+          "texto": "¡Ay, señor, no me haga llorar, que las lágrimas no llenan estanterías! Cuando los chilenos se fueron, nos dejaron un desierto de papel; la Biblioteca fue saqueada y nos robaron hasta el aliento de los autores. ¡Un dolor de pecho, le digo!\n\n¿Y cómo lo logré? Pues, con mucha humildad y poca vergüenza, si se me permite. Me puse a recorrer salones y escritorías pidiendo ayuda, pidiendo una página aquí, un tomo allá... ¡Hasta me llamaron el \"bibliotecario mendigo\"! Pero no era mendicidad de calle, era mendicidad de espíritu. Cada libro donado era una victoria contra el olvido.\n\nVaya usted ahora por la calle de la Merced, que allá el aire es más fresco.",
+          "segundos": 5.527
+        }
+      ]
+    }
+  ]
+}

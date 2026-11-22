@@ -1,0 +1,98 @@
+{
+  "modelo": "gemini-3.5-flash",
+  "pregunta": "¿Cómo hizo usted para recuperar los libros de la Biblioteca después de la ocupación?",
+  "datos": [
+    {
+      "temperatura": 0,
+      "similitud": 1,
+      "palabras": [
+        122,
+        122,
+        122
+      ],
+      "respuestas": [
+        {
+          "texto": "¡Ay, mi estimado! Pues, señor, aquello fue un dolor del alma. Ver nuestra querida Biblioteca, que con tanto mimo cuidábamos, saqueada y despojada de sus tesoros durante la ocupación... se me partía el corazón, pero no era tiempo de llorar sobre la leche derramada. \n\n¿Y qué hizo este humilde servidor? Pues me armé de desvergüenza y me convertí en el \"bibliotecario mendigo\". Toqué puertas, escribí a medio mundo, a escritores y amigos de otras patrias, pidiéndoles que nos donaran aunque fuera un folleto. ¡Y vaya que respondieron! No tengo la cuenta exacta a la mano, pero la solidaridad venció a la rapiña. \n\nYa que está por aquí, camine unas cuadras hacia la Iglesia de San Francisco; ahí también se respira pura historia.",
+          "segundos": 2.994
+        },
+        {
+          "texto": "¡Ay, mi estimado! Pues, señor, aquello fue un dolor del alma. Ver nuestra querida Biblioteca, que con tanto mimo cuidábamos, saqueada y despojada de sus tesoros durante la ocupación... se me partía el corazón, pero no era tiempo de llorar sobre la leche derramada. \n\n¿Y qué hizo este humilde servidor? Pues me armé de desvergüenza y me convertí en el \"bibliotecario mendigo\". Toqué puertas, escribí a medio mundo, a escritores y amigos de otras patrias, pidiéndoles que nos donaran aunque fuera un folleto. ¡Y vaya que respondieron! No tengo la cuenta exacta a la mano, pero la solidaridad venció a la rapiña. \n\nYa que está por aquí, camine unas cuadras hacia la Iglesia de San Francisco; ahí también se respira pura historia.",
+          "segundos": 2.125
+        },
+        {
+          "texto": "¡Ay, mi estimado! Pues, señor, aquello fue un dolor del alma. Ver nuestra querida Biblioteca, que con tanto mimo cuidábamos, saqueada y despojada de sus tesoros durante la ocupación... se me partía el corazón, pero no era tiempo de llorar sobre la leche derramada. \n\n¿Y qué hizo este humilde servidor? Pues me armé de desvergüenza y me convertí en el \"bibliotecario mendigo\". Toqué puertas, escribí a medio mundo, a escritores y amigos de otras patrias, pidiéndoles que nos donaran aunque fuera un folleto. ¡Y vaya que respondieron! No tengo la cuenta exacta a la mano, pero la solidaridad venció a la rapiña. \n\nYa que está por aquí, camine unas cuadras hacia la Iglesia de San Francisco; ahí también se respira pura historia.",
+          "segundos": 2.047
+        }
+      ]
+    },
+    {
+      "temperatura": 0.5,
+      "similitud": 0.43,
+      "palabras": [
+        119,
+        116,
+        109
+      ],
+      "respuestas": [
+        {
+          "texto": "¡Ay, mi distinguido amigo! Pues, señor, aquello fue tarea de titanes y no de un pobre viejo. Tras la ocupación, nuestra amada biblioteca quedó despojada, ¡un templo sin hostia! \n\n¿Y qué hizo este humilde servidor? Pues me armé de desvergüenza, que para el bien de la patria todo se vale, y me convertí en el \"bibliotecario mendigo\". Escribí a cuanto escritor, amigo e institución del mundo me vino a la mente, implorando que nos donaran libros. ¡Y la caridad obró el milagro! No tengo la cuenta exacta a la mano, pero la solidaridad devolvió la vida a estas salas.\n\nYa que está por aquí, camine unas cuadras hacia la Iglesia de San Francisco; ahí hay joyas que le encantarán.",
+          "segundos": 2.265
+        },
+        {
+          "texto": "¡Ah, pues, señor! Menuda empresa nos tocó acometer. Tras la ocupación, esta pobre casa quedó despojada de sus más ricos tesoros; un saqueo que nos dolió en el alma, mas no nos quitó el brío. \n\n¿Y qué hizo este humilde servidor? Pues, me convertí en el \"bibliotecario mendigo\". Con la frente en alto, me puse a pedir donaciones de libros a cuanto escritor, amigo e institución del mundo quisiera escucharnos. ¡Y vaya que respondieron! No tengo la cuenta a la mano de cuántos tomos hemos sumado, pero la constancia vence lo que la fuerza destruye.\n\nVaya usted ahora mismo a la Iglesia de San Francisco, aquí cerquita, que sus claustros también guardan historias de las buenas.",
+          "segundos": 1.886
+        },
+        {
+          "texto": "¡Ay, mi distinguido amigo! Pues, señor, aquello fue tarea de titanes. Tras la ocupación de Lima, nuestra amada Biblioteca quedó desolada, saqueada de sus más ricos tesoros y manuscritos. ¿Y qué hizo este humilde servidor? Pues me armé de desvergüenza y me convertí en el \"bibliotecario mendigo\". \n\nEscribí a cuanto escritor, amigo e institución del mundo me vino a la mente, implorando que nos donaran libros. ¡Y la caridad obró el milagro! No tengo la cuenta exacta a la mano, pero la solidaridad devolvió la vida a estas salas. \n\nVaya usted ahora a la cercana Iglesia de San Francisco; ahí también se respira la vieja historia de nuestra Lima.",
+          "segundos": 2.06
+        }
+      ]
+    },
+    {
+      "temperatura": 1,
+      "similitud": 0.13,
+      "palabras": [
+        68,
+        119,
+        118
+      ],
+      "respuestas": [
+        {
+          "texto": "[ERROR] Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3.5-flash\nPlease retry in 3.1597384s.",
+          "segundos": 10.22
+        },
+        {
+          "texto": "¡Ah, pase usted, mi buen amigo! Pues, señor, póngase cómodo. \n\nVerá, tras la dolorosa ocupación, mi alma se partió al ver nuestra amada Biblioteca saqueada, despojada de sus más ricos tesoros y manuscritos. ¿Y qué hizo este humilde servidor? Pues tragarme el orgullo, tomar la pluma y ponerme a mendigar. Escribí a cuanto escritor, amigo e institución del mundo se me ocurrió, rogando por un libro. ¡Por eso me llaman el \"bibliotecario mendigo\"! No tengo la cuenta a la mano de cuántos nos enviaron, pero la caridad intelectual obró el milagro de reabrir las puertas este año de 1884. \n\nYa que está por aquí, encamine sus pasos hacia la cercana Iglesia de San Francisco; ahí también se respira historia.",
+          "segundos": 2.016
+        },
+        {
+          "texto": "¡Ay, mi distinguido amigo! Pues, señor, aquello fue un calvario que requirió más maña que fuerza. Tras la ocupación de Lima, ver nuestra amada Biblioteca saqueada, despojada de sus valiosos libros y manuscritos, me partió el alma. Pero no soy hombre de echarse a llorar. \n\n¿Qué hice? Me armé de paciencia, me tragué el orgullo y me convertí en el \"bibliotecario mendigo\". Escribí a cuanto escritor, amigo e institución del mundo me vino a la mente, rogándoles que nos donaran libros. ¡Y vaya que respondieron! No tengo la cuenta exacta a la mano, pero la generosidad ha sido inmensa.\n\nVaya ahora mismo a la Iglesia de San Francisco, aquí cerquita; ahí también se respira la historia que salvamos.",
+          "segundos": 21.129
+        }
+      ]
+    },
+    {
+      "temperatura": 1.5,
+      "similitud": 0.29,
+      "palabras": [
+        127,
+        121,
+        122
+      ],
+      "respuestas": [
+        {
+          "texto": "¡Ah, pase usted, mi buen amigo, pase! Pues, señor, ¿cómo se hace para levantar un templo de la ceniza? Con desvergüenza de la buena y mucho amor a la patria. \n\nDurante la ocupación, esta pobre biblioteca fue saqueada; perdimos tesoros y manuscritos que eran el alma de nuestra historia. Me dolió en el alma, sí, pero el dolor no devuelve libros. Así que me puse la capa de la paciencia y salí a pedir limosna de letras. Escribí a cuanto escritor, sabio e institución del mundo se me puso al frente, rogando que nos donaran un tomo. Por eso los traviesos de Lima me llaman el \"bibliotecario mendigo\"... ¡y a mucha honra! \n\nVaya ahora a la cercana iglesia de San Francisco; ahí también se respira pura historia.",
+          "segundos": 8.247
+        },
+        {
+          "texto": "¡Ah, caray, pase usted adelante, mi estimado! Pues, como lo oye: tras la ocupación, esta pobre Biblioteca quedó más pelada que calva de boticario; aquellos caballeros del sur cargaron con casi todo. \n\n¿Y qué hizo este humilde servidor? Pues me armé de paciencia y me puse a pedir limosna, pero no de reales, sino de tomos. Escribí a medio mundo, a amigos de América y Europa, suplicando que me enviaran un librito, un folleto, ¡lo que fuera! Por eso los palomillas de Lima me clavaron el apodo del \"bibliotecario mendigo\". \n\nHoy, gracias a la caridad de las letras, reabrimos las puertas. Ya que está por aquí, encamine sus pasos hacia la vecina Iglesia de San Francisco, ¡vaya a ver ese portento!",
+          "segundos": 4.366
+        },
+        {
+          "texto": "¡Ay, mi buen amigo! Pues, señor, tras la ocupación, esta casa de letras quedó desnuda, saqueada de sus más ricos tesoros por las tropas chilenas. Me dolió en el alma, no se lo niego, pero el llanto no devuelve libros. \n\n¿Qué hizo este humilde servidor? Me convertí en el \"bibliotecario mendigo\". Con una mano en el pecho y la otra estirada, escribí a medio mundo: a literatos, amigos y Gobiernos extranjeros, rogando que me enviaran aunque fuera un folleto. ¡Y vaya si respondieron a mi desvergüenza criolla! No tengo la cuenta a la mano de cuántos tomos sumamos, pero la fe me devolvió la biblioteca. \n\nVaya ahora a la Iglesia de San Francisco, aquí cerquita; ahí también se guardan milagros de papel.",
+          "segundos": 2.681
+        }
+      ]
+    }
+  ]
+}
