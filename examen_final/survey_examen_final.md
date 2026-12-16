@@ -6,6 +6,142 @@ Lo marcado como **[complemento]** no está en el material del curso: lo agregué
 
 ---
 
+## Glosario de siglas y términos
+
+Las definiciones son de apoyo para repasar y no todas están escritas así en el material **[complemento]**.
+
+### Siglas
+
+| Sigla | Significa | En sencillo |
+|---|---|---|
+| AEC | Acoustic Echo Cancellation (cancelación de eco acústico) | Evita que el micrófono capte la voz del propio asistente |
+| API | Application Programming Interface (interfaz de programación de aplicaciones) | Forma en que un programa pide servicios a otro, por ejemplo a un modelo de IA |
+| AR | Augmented Reality (realidad aumentada) | Información digital superpuesta sobre el mundo real |
+| ARIA | Accessible Rich Internet Applications (aplicaciones web enriquecidas accesibles) | Atributos HTML que describen los elementos a los lectores de pantalla |
+| ASQ | After-Scenario Questionnaire (cuestionario tras el escenario) | Tres preguntas que se responden después de cada tarea |
+| ASR | Automatic Speech Recognition (reconocimiento automático del habla) | Convierte la voz en texto |
+| BCI | Brain-Computer Interface (interfaz cerebro-computadora) | Control de un equipo con señales del cerebro |
+| BD | Base de datos | En RAG, la base de datos vectorial guarda los embeddings |
+| BERT | Bidirectional Encoder Representations from Transformers (representaciones de codificador bidireccional de transformers) | Modelo de lenguaje que mejoró la comprensión del contexto; el curso lo ubica en la 2.ª generación de VUI |
+| CCPA | California Consumer Privacy Act (Ley de Privacidad del Consumidor de California) | Ley de privacidad de datos del estado de California (EE. UU.) |
+| CHI | Conference on Human Factors in Computing Systems (conferencia sobre factores humanos en sistemas de computación) | Congreso internacional de interacción humano-computadora; aparece como referencia de un estudio |
+| DECIDE | Determine, Explore, Choose, Identify, Decide, Evaluate (determinar, explorar, escoger, identificar, decidir, evaluar) | Marco de seis pasos para planificar una evaluación con usuarios |
+| DM | Dialog Manager (gestor de diálogo) | Lleva el contexto de la conversación y decide el siguiente paso |
+| EAA | European Accessibility Act (Ley Europea de Accesibilidad) | Norma europea que exige accesibilidad en productos y servicios digitales |
+| EDGE | Enhanced Data rates for GSM Evolution (tasas de datos mejoradas para la evolución de GSM) | Red móvil antigua y lenta (2G mejorada) |
+| GDPR | General Data Protection Regulation (Reglamento General de Protección de Datos) | Reglamento europeo de protección de datos personales; es una norma, no un organismo |
+| GPS | Global Positioning System (sistema de posicionamiento global) | Sistema satelital que da la ubicación del dispositivo |
+| GPT | Generative Pre-trained Transformer (transformer generativo preentrenado) | Familia de LLM de OpenAI |
+| GSR | Galvanic Skin Response (respuesta galvánica de la piel) | Mide la conductancia de la piel, que cambia con la sudoración y la emoción |
+| GUI | Graphical User Interface (interfaz gráfica de usuario) | Interfaz con ventanas, botones e íconos |
+| HMI | Human-Machine Interface (interfaz humano-máquina) | Forma en que la persona interactúa con una máquina, por ejemplo un coche |
+| IA | Inteligencia Artificial | Sistemas que realizan tareas que requieren razonamiento o aprendizaje |
+| IARPA | Intelligence Advanced Research Projects Activity (actividad de proyectos de investigación avanzada de inteligencia) | Agencia de EE. UU. que impulsó el dataset Babel |
+| IHC | Interacción Humano-Computador | El nombre del curso |
+| INFOQUAL | Information Quality (calidad de la información) | Subescala del PSSUQ: ítems 7 a 12 |
+| INTERQUAL | Interface Quality (calidad de la interfaz) | Subescala del PSSUQ: ítems 13 a 15 (el PDF del curso dice 13 a 16) |
+| LLM | Large Language Model (modelo de lenguaje de gran tamaño) | Modelo de IA entrenado con enormes cantidades de texto para generar lenguaje |
+| MIT | Massachusetts Institute of Technology (Instituto Tecnológico de Massachusetts) | Universidad estadounidense donde se ubican los MIT Living Labs |
+| NA | No aplica | Opción del PSSUQ que no entra en el promedio |
+| NASA-TLX | NASA Task Load Index (índice de carga de tarea de la NASA) | Cuestionario que mide la carga mental percibida |
+| NLG | Natural Language Generation (generación de lenguaje natural) | Convierte la información en una respuesta en lenguaje natural |
+| NLU | Natural Language Understanding (comprensión del lenguaje natural) | Extrae el significado de lo que dice el usuario: intención y datos |
+| NPS | Net Promoter Score (puntuación neta de promotores) | Pregunta de 0 a 10 sobre recomendar; se restan detractores a promotores |
+| NVDA | NonVisual Desktop Access | Lector de pantalla gratuito para Windows |
+| OCEAN | Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism (apertura, escrupulosidad, extroversión, amabilidad, neuroticismo) | Los cinco rasgos del modelo Big Five |
+| PC | Práctica Calificada | PC4 es la cuarta práctica calificada |
+| PRD | Product Requirements Document (documento de requisitos del producto) | Documento que describe qué debe hacer el producto |
+| PSSUQ | Post-Study System Usability Questionnaire (cuestionario de usabilidad del sistema tras el estudio) | Cuestionario de satisfacción que se responde al final de las tareas |
+| PWA | Progressive Web App (aplicación web progresiva) | Página web que se instala y se usa como una app en el móvil |
+| RAG | Retrieval Augmented Generation (generación aumentada por recuperación) | Busca información externa y se la entrega al LLM antes de que responda |
+| SMS | Short Message Service (servicio de mensajes cortos) | Mensajes de texto del teléfono móvil |
+| SSML | Speech Synthesis Markup Language (lenguaje de marcado para síntesis de voz) | Etiquetas dentro del texto para controlar pausas, énfasis y entonación del TTS |
+| STT | Speech-to-Text (voz a texto) | Convierte la voz en texto; en el Lab12 es la primera etapa |
+| SUS | System Usability Scale (escala de usabilidad del sistema) | Cuestionario con puntaje de 0 a 100; aquí más alto es mejor |
+| SYSUSE | System Usefulness (utilidad del sistema) | Subescala del PSSUQ: ítems 1 a 6 |
+| TTS | Text-to-Speech (texto a voz) | Convierte el texto de la respuesta en audio |
+| UI | User Interface (interfaz de usuario) | Lo que el usuario ve y toca |
+| UMTS | Universal Mobile Telecommunications System (sistema universal de telecomunicaciones móviles) | Red móvil de tercera generación (3G) |
+| UX | User Experience (experiencia de usuario) | Todo lo que siente la persona al usar un producto |
+| VAD | Voice Activity Detection (detección de actividad de voz) | Detecta cuándo hay voz y cuándo hay silencio |
+| VR | Virtual Reality (realidad virtual) | Entorno digital completo en el que la persona se sumerge |
+| VUI | Voice User Interface (interfaz de usuario de voz) | Interfaz que se usa hablando y escuchando |
+| W3C | World Wide Web Consortium (consorcio internacional que define los estándares de la web) | Organismo que publica las pautas WCAG |
+| WCAG | Web Content Accessibility Guidelines (pautas de accesibilidad web) | Reglas para que las webs sean accesibles; niveles A, AA y AAA |
+
+### Términos
+
+| Término | Qué es |
+|---|---|
+| Agente (LLM) | Modelo de lenguaje que decide por sí mismo qué paso seguir y qué herramienta usar |
+| Alucinación | Respuesta inventada que suena segura pero no es cierta |
+| axe-core | Librería de código abierto que revisa una página contra WCAG; detecta solo una parte de los problemas |
+| Barge-in | El usuario interrumpe al asistente mientras habla; el sistema detiene el TTS y vuelve a escuchar |
+| Big Five | Modelo de personalidad con cinco rasgos (OCEAN) |
+| Carga cognitiva | Esfuerzo mental que exige una interfaz; si es alto, el usuario se cansa o se equivoca |
+| Chunk (fragmento) | Trozo de un documento que se indexa para RAG |
+| Cifrado en tránsito y en reposo | Proteger los datos mientras viajan por la red y mientras están guardados |
+| Cocktail party (problema del) | Dificultad para separar la voz de una persona entre varias voces y ruido |
+| Code-switching | Cambiar de idioma dentro de una misma frase o conversación |
+| Confiabilidad | Si el método da el mismo resultado cuando se repite |
+| Consentimiento informado | Aceptación voluntaria de participar, después de explicar qué se hará con los datos |
+| Crowdsourcing | Pedir tareas a muchas personas por internet, de forma rápida y barata |
+| Dataset | Conjunto de grabaciones con su transcripción, para entrenar o evaluar un ASR |
+| Diagrama C4 | Forma de dibujar la arquitectura en cuatro niveles: contexto, contenedores, componentes y código |
+| Diseño emocional (Norman) | Tres niveles de respuesta al producto: visceral (impresión inmediata), conductual (uso) y reflexivo (significado y recuerdo) |
+| Efecto Hawthorne | Las personas cambian su conducta porque saben que las observan |
+| Embeddings | Representación numérica de un texto; los textos de significado parecido quedan cerca, lo que permite buscar por similitud (top-k: los k más parecidos) |
+| Escala Likert | Escala de respuesta (por ejemplo, de 1 a 7) para indicar el grado de acuerdo |
+| Falso positivo | Alerta que parece un problema y no lo es |
+| Fine-tuning | Reentrenar un modelo ya hecho con datos propios para cambiar sus pesos; RAG no hace esto |
+| Function calling | El modelo pide ejecutar una función externa (por ejemplo, consultar el clima) y usa el resultado en su respuesta |
+| Groq | Servicio (API) que ejecuta modelos de lenguaje de código abierto con respuesta muy rápida |
+| Guardrails | Reglas o filtros que limitan lo que el sistema puede decir o hacer |
+| Heurística de usabilidad | Regla general de buen diseño (por ejemplo, las de Nielsen) que un experto revisa sin usuarios |
+| In the wild | Estudio en el entorno real de uso, fuera del laboratorio |
+| Inferencia | Usar un modelo ya entrenado para generar respuestas, sin entrenarlo otra vez |
+| Intent | Lo que quiere el usuario, elegido de una lista cerrada que define el diseñador (por ejemplo, pedir_pizza) |
+| Intent router | Componente que manda cada petición por la vía correcta: rápida (intents) o LLM |
+| LangChain | Framework para construir aplicaciones con LLM; el Lab09 lo nombra, aunque el código usa directamente el cliente de Groq |
+| Latencia | Tiempo entre la acción del usuario y la respuesta del sistema |
+| Ley 29733 | Ley peruana de protección de datos personales |
+| Ley de Fitts | El tiempo para llegar a un objetivo depende de la distancia y del tamaño del objetivo |
+| Ley de Hick | El tiempo para decidir crece con el número de opciones (de forma logarítmica) |
+| Límite de contexto | Cantidad máxima de texto (en tokens) que el modelo puede leer en una llamada |
+| Living lab | Entorno de vida real con sensores o registros para evaluar el uso cotidiano; el curso lo incluye en la evaluación controlada con usuarios |
+| Mapa de calor (heatmap) | Imagen que muestra con colores dónde miran o hacen clic los usuarios |
+| Memoria conversacional | Recordar lo dicho: inmediata (1 a 5 turnos), de sesión o persistente (entre sesiones). El LLM no recuerda solo; la memoria se logra reenviando el historial |
+| Multimodalidad | Combinar voz, pantalla, texto, imagen o audio en una misma interacción |
+| Opt-out | Opción de no participar o de no guardar los datos |
+| Pipeline | Cadena de etapas en la que la salida de una es la entrada de la siguiente |
+| Productor-consumidor | Una etapa produce datos y otra los consume al mismo tiempo, sin esperarla |
+| Progressive disclosure | Mostrar solo lo necesario al principio y revelar más opciones según se necesiten |
+| Prompt chaining | Agregar contexto nuevo al system prompt en cada turno para guiar un flujo |
+| Prompt engineering | Diseñar las instrucciones (prompts) para obtener mejores respuestas del modelo |
+| Prosodia | Entonación, ritmo, pausas y énfasis de la voz |
+| Prueba de usabilidad | Sesión con usuarios reales que hacen tareas mientras se observa y se mide |
+| Reprompt | Volver a pedir un dato cuando el usuario no respondió o no se entendió |
+| Roles (system, user, assistant) | En un chat con LLM: system define al asistente, user es la persona y assistant son las respuestas previas |
+| Severidad | Qué tan grave es un problema de usabilidad |
+| Slot | Dato concreto dentro de un intent (tamaño, ingrediente, ciudad) |
+| Streaming | Enviar o mostrar datos por partes mientras se generan, sin esperar a que termine todo |
+| Streamlit | Librería de Python para construir la interfaz web sin escribir HTML |
+| System prompt | Instrucciones fijas que el diseñador da al LLM antes de la conversación: personalidad, límites y propósito |
+| Test A/B | Comparar dos versiones con usuarios reales para ver cuál funciona mejor |
+| Tokens | Unidad de texto que procesa el modelo (aprox. una palabra o parte de una); los límites de uso se cuentan en tokens |
+| Tomar turnos | Dejar claro quién habla en cada momento; respuestas cortas y preguntas que ceden el turno |
+| Transformers | Arquitectura de red neuronal en la que se basan BERT y los LLM actuales |
+| Usabilidad | Qué tan fácil, eficiente y satisfactorio resulta usar algo |
+| Utterance | Lo que dice el usuario en una vuelta, transcrito a texto |
+| Validez | Si el método mide lo que dice medir |
+| Validez ecológica | Si el entorno de la evaluación no distorsiona los resultados (qué tan parecido es a la vida real) |
+| Voiceprint | Huella de voz que identifica a una persona; es un dato biométrico |
+| Wake word | Palabra de activación (por ejemplo, "Oye, asistente") que despierta al dispositivo; se detecta en el propio dispositivo |
+| Whisper | Modelo de reconocimiento de voz de OpenAI, usado como ASR en el caso Pizza Express |
+| Zero-shot | Clonar una voz con un fragmento de referencia, sin entrenar el modelo para esa voz |
+
+---
+
 ## 0. Fuentes y límites
 
 | Semana | Teoría | Laboratorio | Tarea / PC |
@@ -130,13 +266,28 @@ Tres bots con el mismo código y distinto prompt: un quiz de medicina (5 opcione
 
 | Gen. | Años | Base técnica | Ejemplos | Limitación |
 |---|---|---|---|---|
-| 1.ª | 2011–2019 | Intents y slots (entities) para comandos estructurados | Siri inicial, Alexa Skills básicas | Poca flexibilidad con las variaciones lingüísticas |
+| 1.ª | 2011–2019 | Intents y slots (entities: los datos concretos que se extraen de la frase para completar la acción, como tamaño o ciudad; no son bloques de código) para comandos estructurados | Siri inicial, Alexa Skills básicas | Poca flexibilidad con las variaciones lingüísticas |
 | 2.ª | 2020–2023 | NLU avanzado con BERT y Transformers, mejor comprensión del contexto | Alexa Skill Flows, Google Assistant Continued Conversation | Personalización limitada |
 | 3.ª | 2023–2026 | LLMs e IA generativa: conversación natural, contexto profundo, razonamiento | ChatGPT Voice, Claude, Gemini Live | Costo, latencia y alucinaciones (de ahí los híbridos) |
 
 > Frase para citar: **"No estamos reemplazando VUI tradicionales, sino expandiendo capacidades. Los sistemas modernos combinan ambos enfoques."**
 
 ### 3.2 Pipeline moderno en 8 etapas (objetivo: menos de 700 ms)
+
+```mermaid
+flowchart TD
+    A["1. Captura y preprocesamiento<br/>AEC · VAD · reducción de ruido"] --> B["2. Wake word<br/>detección local"]
+    B --> C["3. ASR<br/>voz a texto (streaming)"]
+    C --> D["4. NLU<br/>intent + slots"]
+    D --> E
+    subgraph M["Con un LLM, DM y NLG se fusionan"]
+        E["5. DM + agente LLM<br/>contexto y decisión"] --> F["6. NLG<br/>respuesta en texto"]
+    end
+    E <-->|function calling| H["Herramientas<br/>API del clima, reproductor"]
+    F --> G["7. TTS<br/>texto a voz (streaming)"]
+    G --> I["8. Reproducción"]
+    I -->|"barge-in: corta el TTS y reactiva el ASR"| C
+```
 
 | # | Etapa | Qué hace | Palabras clave |
 |---|---|---|---|
@@ -150,7 +301,7 @@ Tres bots con el mismo código y distinto prompt: un quiz de medicina (5 opcione
 | 8 | Reproducción + **barge-in** | Reproduce el audio | Si el usuario interrumpe, **detiene el TTS y reactiva el ASR** |
 
 - **El secreto de que suene "humano": la latencia.** Lo que importa es el tiempo hasta el **primer audio**. Por eso el pipeline es asíncrono, tipo productor-consumidor: ninguna etapa bloquea a la siguiente. La meta es que pasen menos de **700 ms** entre que el usuario termina de hablar y oye la primera palabra.
-- **Disyuntiva clave:** un LLM puede reemplazar las etapas 2 a 4 (NLU, DM y NLG) en un solo modelo, pero **mantener componentes separados da más control y menor costo**.
+- **Disyuntiva clave:** un LLM puede reemplazar las etapas 4 a 6 (NLU, DM y NLG; la diapositiva dice "pasos 2-4" porque usa una lista de 5 pasos: ASR, NLU, diálogo, NLG y TTS) en un solo modelo, pero **mantener componentes separados da más control y menor costo**.
 
 ### 3.3 NLU tradicional frente a NLU con LLM
 
