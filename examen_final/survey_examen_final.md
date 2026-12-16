@@ -1091,140 +1091,217 @@ La orden bajó de 4 min a 90 s, 95 % de comprensión, 78 % de éxito sin humano 
 
 Fuente: `examen_final/CC451-EF-2026-1.pdf.md`. Es de otro ciclo y sirve para practicar. No hay clave oficial: las respuestas son de este repaso. Puntaje: preguntas 1 a 16, 0.5 cada una; 17 y 18, 2 puntos cada una; 19, 8 puntos.
 
-<details><summary>1. El diseño centrado en el usuario se fundamenta en tres principios. ¿Cuál opción los describe?<br>a) Usabilidad, accesibilidad y estética visual · b) Foco temprano en los usuarios y sus objetivos; medición empírica con criterios de usabilidad cuantificables; diseño iterativo · c) Eficiencia, efectividad y satisfacción · d) Recopilación de datos, análisis de requisitos y validación con clientes</summary>
+<br>
 
-**b).** (c) son las dimensiones de la usabilidad, no los principios del diseño.
+<details>
+<summary><b>1.</b> El diseño centrado en el usuario se fundamenta en tres principios. ¿Cuál opción los describe?<br>
+&emsp;&emsp;a) Usabilidad, accesibilidad y estética visual<br>
+&emsp;&emsp;b) Foco temprano en los usuarios y sus objetivos; medición empírica con criterios de usabilidad cuantificables; diseño iterativo<br>
+&emsp;&emsp;c) Eficiencia, efectividad y satisfacción<br>
+&emsp;&emsp;d) Recopilación de datos, análisis de requisitos y validación con clientes</summary>
 
-</details>
-
-<details><summary>2. ¿Qué es una Persona en diseño de interacción? Dos razones por las que no debe ser un usuario real ni uno idealizado.</summary>
-
-Un perfil **ficticio pero realista** de un usuario típico, construido con datos de usuarios reales: nombre, objetivos, habilidades, contexto y frustraciones. **[complemento]**
-
-- **No un usuario real:** representa a un grupo; una sola persona trae rasgos particulares que estrechan el diseño.
-- **No idealizado:** un usuario perfecto no tiene limitaciones ni se equivoca, y se terminaría diseñando para alguien que no existe.
+> **b).** (c) son las dimensiones de la usabilidad, no los principios del diseño.
 
 </details>
 
-<details><summary>3. En el pipeline VUI con LLM, ¿qué pasos tradicionales puede consolidar un único modelo?<br>A. ASR, TTS y Wake Word · B. NLU, Diálogo/NLG y Gestión del Estado · C. Solo TTS y ASR · D. El micrófono y el altavoz</summary>
+<br>
 
-**B.**
+<details>
+<summary><b>2.</b> ¿Qué es una Persona en diseño de interacción? Dos razones por las que no debe ser un usuario real ni uno idealizado.</summary>
 
-</details>
-
-<details><summary>4. Diferencia entre confirmación implícita y explícita, con un ejemplo de cuándo usar cada una. (La 12 es idéntica.)</summary>
-
-- **Implícita:** el sistema repite el dato dentro de su respuesta y sigue ("Ok, un helado de chocolate"). Para **bajo riesgo** y alta confianza.
-- **Explícita:** pregunta y espera un sí o un no ("¿Confirmas cancelar el pedido #1234?"). Para **alto riesgo** o baja confianza, como transferir dinero.
-
-</details>
-
-<details><summary>5. Dos estrategias de *handoff* (cambio de canal) entre voz y visual.</summary>
-
-1. **Voz → pantalla:** lo denso se manda a la app ("Listo. Te envié el recibo a tu app").
-2. **App → voz:** *handoff* por dificultad, cuando el usuario se traba ("¿Necesitas ayuda? Puedes hablar con nuestro asistente").
+> Un perfil **ficticio pero realista** de un usuario típico, construido con datos de usuarios reales: nombre, objetivos, habilidades, contexto y frustraciones. **[complemento]**
+>
+> - **No un usuario real:** representa a un grupo; una sola persona trae rasgos particulares que estrechan el diseño.
+> - **No idealizado:** un usuario perfecto no tiene limitaciones ni se equivoca, y se terminaría diseñando para alguien que no existe.
 
 </details>
 
-<details><summary>6. Los 3 pasos del pipeline RAG en un sistema con VUI, desde los documentos hasta la respuesta.</summary>
+<br>
 
-1. **Indexación:** documentos → fragmentos (*chunks*) → *embeddings* → base de datos vectorial.
-2. **Recuperación:** el ASR transcribe la pregunta, se convierte en vector y se traen los fragmentos más parecidos.
-3. **Generación:** los fragmentos se insertan en el prompt, el LLM responde con esos hechos y el TTS lo dice.
+<details>
+<summary><b>3.</b> En el pipeline VUI con LLM, ¿qué pasos tradicionales puede consolidar un único modelo?<br>
+&emsp;&emsp;A. ASR, TTS y Wake Word<br>
+&emsp;&emsp;B. NLU, Diálogo/NLG y Gestión del Estado<br>
+&emsp;&emsp;C. Solo TTS y ASR<br>
+&emsp;&emsp;D. El micrófono y el altavoz</summary>
 
-</details>
-
-<details><summary>7. Los tres tipos de contexto que una VUI debe aprovechar.</summary>
-
-- **Físico:** dónde está y qué hace.
-- **Conversacional:** de qué estaba hablando.
-- **Emocional:** cuál es su estado de ánimo.
+> **B.**
 
 </details>
 
-<details><summary>8. ¿Cuál NO es una estrategia de mitigación de riesgos éticos en VUI?<br>a) Cifrar el audio en tránsito y en reposo · b) Indicador visual con el micrófono activo · c) Almacenar necesariamente los *voiceprints* para mejorar el servicio · d) Anonimizar los *logs*</summary>
+<br>
 
-**c).**
+<details>
+<summary><b>4.</b> Diferencia entre confirmación implícita y explícita, con un ejemplo de cuándo usar cada una. (La 12 es idéntica.)</summary>
 
-</details>
-
-<details><summary>9. ¿Por qué se prioriza la prevención sobre la corrección de errores? Dos razones.</summary>
-
-1. La voz es **secuencial**: corregir cuesta turnos completos y tiempo.
-2. El usuario **no ve** lo que el sistema entendió ni puede editarlo, así que el error se nota tarde y genera frustración o abandono.
+> - **Implícita:** el sistema repite el dato dentro de su respuesta y sigue ("Ok, un helado de chocolate"). Para **bajo riesgo** y alta confianza.
+> - **Explícita:** pregunta y espera un sí o un no ("¿Confirmas cancelar el pedido #1234?"). Para **alto riesgo** o baja confianza, como transferir dinero.
 
 </details>
 
-<details><summary>10. Define triangulación en la evaluación biométrica y da un ejemplo que vaya más allá de la atención visual.</summary>
+<br>
 
-**Triangulación:** combinar fuentes o métodos independientes para interpretar el mismo fenómeno y confirmar el hallazgo. **[complemento: el término no aparece en el material]**
+<details>
+<summary><b>5.</b> Dos estrategias de <i>handoff</i> (cambio de canal) entre voz y visual.</summary>
 
-Ejemplo: el *eye tracking* muestra que alguien mira 4 s un botón, pero no si es interés o confusión. Se suma **GSR** (activación emocional) y lo que dice al **pensar en voz alta**: mirada larga + pico de GSR + "no sé qué hace esto" = confusión.
-
-</details>
-
-<details><summary>11. Dos ventajas y dos limitaciones de los *synthetic users*.</summary>
-
-**Ventajas:** (1) rapidez y escala, a cualquier hora; (2) bajo costo y disponibles desde un prototipo temprano.
-
-**Limitaciones:** (1) no capturan matices culturales ni emocionales; (2) heredan sesgos del entrenamiento y pueden omitir a usuarios marginados. No reemplazan a usuarios reales y dan una falsa sensación de completitud.
+> 1. **Voz → pantalla:** lo denso se manda a la app ("Listo. Te envié el recibo a tu app").
+> 2. **App → voz:** *handoff* por dificultad, cuando el usuario se traba ("¿Necesitas ayuda? Puedes hablar con nuestro asistente").
 
 </details>
 
-<details><summary>12. Confirmación implícita y explícita (repetida).</summary>
+<br>
 
-Igual que la **4**.
+<details>
+<summary><b>6.</b> Los 3 pasos del pipeline RAG en un sistema con VUI, desde los documentos hasta la respuesta.</summary>
 
-</details>
-
-<details><summary>13. En una arquitectura híbrida, ¿qué consultas procesa primero el *Intent Router*?<br>a) Complejas y abiertas · b) Las que requieren RAG · c) Simples y deterministas, como cancelar una orden o ver un envío · d) Las que siempre van al LLM</summary>
-
-**c).**
-
-</details>
-
-<details><summary>14. ¿Qué modelo de rasgos se conoce como Big 5 y qué siglas lo representan?</summary>
-
-**OCEAN:** *Openness* (apertura), *Conscientiousness* (escrupulosidad), *Extraversion* (extroversión), *Agreeableness* (amabilidad) y *Neuroticism* (neuroticismo).
+> 1. **Indexación:** documentos → fragmentos (*chunks*) → *embeddings* → base de datos vectorial.
+> 2. **Recuperación:** el ASR transcribe la pregunta, se convierte en vector y se traen los fragmentos más parecidos.
+> 3. **Generación:** los fragmentos se insertan en el prompt, el LLM responde con esos hechos y el TTS lo dice.
 
 </details>
 
-<details><summary>15. Sobre la memoria conversacional, ¿qué afirmación es correcta?<br>A. La persistente no requiere consideraciones legales · B. La inmediata abarca toda la sesión y la de sesión solo el último turno · C. La persistente debe cumplir GDPR y ser transparente · D. Más memoria, menos costo</summary>
+<br>
 
-**C.**
+<details>
+<summary><b>7.</b> Los tres tipos de contexto que una VUI debe aprovechar.</summary>
 
-</details>
-
-<details><summary>16. Dos limitaciones de los LLM puros que justifican una arquitectura híbrida.</summary>
-
-Dos cualesquiera: **costo** alto a escala, **latencia** de 500 ms a 2 s, respuestas **no deterministas** y **alucinaciones**.
-
-</details>
-
-<details><summary>17 y 18 (2 pts cada una). Entrega del Laboratorio 12 y de la tarea de la lección 13.</summary>
-
-No son de conocimiento: el docente verifica que la tarea se haya entregado a tiempo y bien desarrollada.
+> - **Físico:** dónde está y qué hace.
+> - **Conversacional:** de qué estaba hablando.
+> - **Emocional:** cuál es su estado de ánimo.
 
 </details>
 
-<details><summary>19 (8 pts). Proyecto del curso: a) objetivos logrados y pendientes, b) aporte personal (enumerar), c) tecnologías y métodos.</summary>
+<br>
 
-**Borrador sacado del README (versión PC04) y de tu documento de aporte; revísalo antes de usarlo.**
+<details>
+<summary><b>8.</b> ¿Cuál NO es una estrategia de mitigación de riesgos éticos en VUI?<br>
+&emsp;&emsp;a) Cifrar el audio en tránsito y en reposo<br>
+&emsp;&emsp;b) Indicador visual con el micrófono activo<br>
+&emsp;&emsp;c) Almacenar necesariamente los <i>voiceprints</i> para mejorar el servicio<br>
+&emsp;&emsp;d) Anonimizar los <i>logs</i></summary>
 
-**a) CyberDojo:** entrenamiento contra phishing y vishing con ataques simulados por voz y chat.
-- Logrado: PWA en laptop y celular con uso sin conexión; llamadas, sensei y comandos por voz con alternativa en texto y botones; LLM con capa de abstracción; perfil persistente; salas y torneos en tiempo real; diseño emocional de Norman; 0 violaciones en axe; evaluación con usuarios (entregada en PC05).
-- Pendiente: persistencia en PostgreSQL (el plan gratuito de Render borra los datos al reiniciar).
+> **c).**
 
-**b) Mi aporte:**
-1. Servidor: API, JWT, salas y torneos por SSE, panel de administración.
-2. Capa LLM con abstracción de proveedores.
-3. Indicador del micrófono con cuatro estados.
-4. Mensajes de error de voz que dicen qué hacer (7 casos).
-5. Envío de la frase apenas termina de hablar.
-6. Botón y ficha del usuario activo.
-7. *Service worker* con red primero y página de diagnóstico del micrófono.
+</details>
 
-**c)** Node.js, PWA, Web Speech API, JWT, SSE y LLM intercambiables (Anthropic, OpenAI, Gemini, Ollama). Métodos: análisis de *stakeholders*, PACT, requisitos e historias de usuario, matriz de trazabilidad, diagrama C4, pruebas automáticas, axe y pruebas con usuarios.
+<br>
+
+<details>
+<summary><b>9.</b> ¿Por qué se prioriza la prevención sobre la corrección de errores? Dos razones.</summary>
+
+> 1. La voz es **secuencial**: corregir cuesta turnos completos y tiempo.
+> 2. El usuario **no ve** lo que el sistema entendió ni puede editarlo, así que el error se nota tarde y genera frustración o abandono.
+
+</details>
+
+<br>
+
+<details>
+<summary><b>10.</b> Define triangulación en la evaluación biométrica y da un ejemplo que vaya más allá de la atención visual.</summary>
+
+> **Triangulación:** combinar fuentes o métodos independientes para interpretar el mismo fenómeno y confirmar el hallazgo. **[complemento: el término no aparece en el material]**
+>
+> Ejemplo: el *eye tracking* muestra que alguien mira 4 s un botón, pero no si es interés o confusión. Se suma **GSR** (activación emocional) y lo que dice al **pensar en voz alta**: mirada larga + pico de GSR + "no sé qué hace esto" = confusión.
+
+</details>
+
+<br>
+
+<details>
+<summary><b>11.</b> Dos ventajas y dos limitaciones de los <i>synthetic users</i>.</summary>
+
+> **Ventajas:** (1) rapidez y escala, a cualquier hora; (2) bajo costo y disponibles desde un prototipo temprano.
+>
+> **Limitaciones:** (1) no capturan matices culturales ni emocionales; (2) heredan sesgos del entrenamiento y pueden omitir a usuarios marginados. No reemplazan a usuarios reales y dan una falsa sensación de completitud.
+
+</details>
+
+<br>
+
+<details>
+<summary><b>12.</b> Confirmación implícita y explícita (repetida).</summary>
+
+> Igual que la **4**.
+
+</details>
+
+<br>
+
+<details>
+<summary><b>13.</b> En una arquitectura híbrida, ¿qué consultas procesa primero el <i>Intent Router</i>?<br>
+&emsp;&emsp;a) Complejas y abiertas<br>
+&emsp;&emsp;b) Las que requieren RAG<br>
+&emsp;&emsp;c) Simples y deterministas, como cancelar una orden o ver un envío<br>
+&emsp;&emsp;d) Las que siempre van al LLM</summary>
+
+> **c).**
+
+</details>
+
+<br>
+
+<details>
+<summary><b>14.</b> ¿Qué modelo de rasgos se conoce como Big 5 y qué siglas lo representan?</summary>
+
+> **OCEAN:** *Openness* (apertura), *Conscientiousness* (escrupulosidad), *Extraversion* (extroversión), *Agreeableness* (amabilidad) y *Neuroticism* (neuroticismo).
+
+</details>
+
+<br>
+
+<details>
+<summary><b>15.</b> Sobre la memoria conversacional, ¿qué afirmación es correcta?<br>
+&emsp;&emsp;A. La persistente no requiere consideraciones legales<br>
+&emsp;&emsp;B. La inmediata abarca toda la sesión y la de sesión solo el último turno<br>
+&emsp;&emsp;C. La persistente debe cumplir GDPR y ser transparente<br>
+&emsp;&emsp;D. Más memoria, menos costo</summary>
+
+> **C.**
+
+</details>
+
+<br>
+
+<details>
+<summary><b>16.</b> Dos limitaciones de los LLM puros que justifican una arquitectura híbrida.</summary>
+
+> Dos cualesquiera: **costo** alto a escala, **latencia** de 500 ms a 2 s, respuestas **no deterministas** y **alucinaciones**.
+
+</details>
+
+<br>
+
+<details>
+<summary><b>17 y 18.</b> (2 pts cada una) Entrega del Laboratorio 12 y de la tarea de la lección 13.</summary>
+
+> No son de conocimiento: el docente verifica que la tarea se haya entregado a tiempo y bien desarrollada.
+
+</details>
+
+<br>
+
+<details>
+<summary><b>19.</b> (8 pts) Proyecto del curso:<br>
+&emsp;&emsp;a) objetivos logrados y pendientes<br>
+&emsp;&emsp;b) aporte personal (enumerar)<br>
+&emsp;&emsp;c) tecnologías y métodos</summary>
+
+> **Borrador sacado del README (versión PC04) y de tu documento de aporte; revísalo antes de usarlo.**
+>
+> **a) CyberDojo:** entrenamiento contra phishing y vishing con ataques simulados por voz y chat.
+> - Logrado: PWA en laptop y celular con uso sin conexión; llamadas, sensei y comandos por voz con alternativa en texto y botones; LLM con capa de abstracción; perfil persistente; salas y torneos en tiempo real; diseño emocional de Norman; 0 violaciones en axe; evaluación con usuarios (entregada en PC05).
+> - Pendiente: persistencia en PostgreSQL (el plan gratuito de Render borra los datos al reiniciar).
+>
+> **b) Mi aporte:**
+> 1. Servidor: API, JWT, salas y torneos por SSE, panel de administración.
+> 2. Capa LLM con abstracción de proveedores.
+> 3. Indicador del micrófono con cuatro estados.
+> 4. Mensajes de error de voz que dicen qué hacer (7 casos).
+> 5. Envío de la frase apenas termina de hablar.
+> 6. Botón y ficha del usuario activo.
+> 7. *Service worker* con red primero y página de diagnóstico del micrófono.
+>
+> **c)** Node.js, PWA, Web Speech API, JWT, SSE y LLM intercambiables (Anthropic, OpenAI, Gemini, Ollama). Métodos: análisis de *stakeholders*, PACT, requisitos e historias de usuario, matriz de trazabilidad, diagrama C4, pruebas automáticas, axe y pruebas con usuarios.
 
 </details>
 
