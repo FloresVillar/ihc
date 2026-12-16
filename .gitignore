@@ -7,8 +7,12 @@ node_modules/
 __pycache__/
 *:Zone.Identifier
 .playwright-mcp/
+.ms-playwright/
+.npm-cache/
 secrets.toml
 apikey.py
 Curso-CC3S2
 HORUS
 cc451-IHC-grupo15-cyberdojo/
+.playwright-teams/
+.chrome-teams-test/
