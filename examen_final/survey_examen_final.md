@@ -1066,3 +1066,270 @@ La orden bajó de 4 min a 90 s, 95 % de comprensión, 78 % de éxito sin humano 
 | Herramientas de VUI | Voiceflow (Speak, Capture, If, API, AI), Botpress, Dialogflow CX, Amazon Lex V2 |
 | Herramientas de evaluación con IA | UIGenie, ChatGPT-Vision, Clarity, Hotjar, Miro (NASA-TLX), Loom, Slack, axe-core, NVDA, Stark, BrowserStack, Notion AI, Airtable, Gamma, Jira, Maze, Otter.ai, Linear, Storybook, Chromatic, Zeroheight |
 | Herramientas de la Tarea 14 | Lighthouse, WAVE, Axe DevTools |
+
+---
+
+## 18. Examen final del ciclo pasado (2026-1), resuelto
+
+Fuente: `examen_final/CC451-EF-2026-1.pdf.md`. Es de otro ciclo y sirve para practicar. No hay clave oficial: las respuestas son de este repaso. Puntaje: preguntas 1 a 16, 0.5 cada una; 17 y 18, 2 puntos cada una; 19, 8 puntos.
+
+<details><summary>1. El diseño centrado en el usuario se fundamenta en tres principios. ¿Cuál opción los describe?<br>a) Usabilidad, accesibilidad y estética visual · b) Foco temprano en los usuarios y sus objetivos; medición empírica con criterios de usabilidad cuantificables; diseño iterativo · c) Eficiencia, efectividad y satisfacción · d) Recopilación de datos, análisis de requisitos y validación con clientes</summary>
+
+**b).** (c) son las dimensiones de la usabilidad, no los principios del diseño.
+
+</details>
+
+<details><summary>2. ¿Qué es una Persona en diseño de interacción? Dos razones por las que no debe ser un usuario real ni uno idealizado.</summary>
+
+Un perfil **ficticio pero realista** de un usuario típico, construido con datos de usuarios reales: nombre, objetivos, habilidades, contexto y frustraciones. **[complemento]**
+
+- **No un usuario real:** representa a un grupo; una sola persona trae rasgos particulares que estrechan el diseño.
+- **No idealizado:** un usuario perfecto no tiene limitaciones ni se equivoca, y se terminaría diseñando para alguien que no existe.
+
+</details>
+
+<details><summary>3. En el pipeline VUI con LLM, ¿qué pasos tradicionales puede consolidar un único modelo?<br>A. ASR, TTS y Wake Word · B. NLU, Diálogo/NLG y Gestión del Estado · C. Solo TTS y ASR · D. El micrófono y el altavoz</summary>
+
+**B.**
+
+</details>
+
+<details><summary>4. Diferencia entre confirmación implícita y explícita, con un ejemplo de cuándo usar cada una. (La 12 es idéntica.)</summary>
+
+- **Implícita:** el sistema repite el dato dentro de su respuesta y sigue ("Ok, un helado de chocolate"). Para **bajo riesgo** y alta confianza.
+- **Explícita:** pregunta y espera un sí o un no ("¿Confirmas cancelar el pedido #1234?"). Para **alto riesgo** o baja confianza, como transferir dinero.
+
+</details>
+
+<details><summary>5. Dos estrategias de *handoff* (cambio de canal) entre voz y visual.</summary>
+
+1. **Voz → pantalla:** lo denso se manda a la app ("Listo. Te envié el recibo a tu app").
+2. **App → voz:** *handoff* por dificultad, cuando el usuario se traba ("¿Necesitas ayuda? Puedes hablar con nuestro asistente").
+
+</details>
+
+<details><summary>6. Los 3 pasos del pipeline RAG en un sistema con VUI, desde los documentos hasta la respuesta.</summary>
+
+1. **Indexación:** documentos → fragmentos (*chunks*) → *embeddings* → base de datos vectorial.
+2. **Recuperación:** el ASR transcribe la pregunta, se convierte en vector y se traen los fragmentos más parecidos.
+3. **Generación:** los fragmentos se insertan en el prompt, el LLM responde con esos hechos y el TTS lo dice.
+
+</details>
+
+<details><summary>7. Los tres tipos de contexto que una VUI debe aprovechar.</summary>
+
+- **Físico:** dónde está y qué hace.
+- **Conversacional:** de qué estaba hablando.
+- **Emocional:** cuál es su estado de ánimo.
+
+</details>
+
+<details><summary>8. ¿Cuál NO es una estrategia de mitigación de riesgos éticos en VUI?<br>a) Cifrar el audio en tránsito y en reposo · b) Indicador visual con el micrófono activo · c) Almacenar necesariamente los *voiceprints* para mejorar el servicio · d) Anonimizar los *logs*</summary>
+
+**c).**
+
+</details>
+
+<details><summary>9. ¿Por qué se prioriza la prevención sobre la corrección de errores? Dos razones.</summary>
+
+1. La voz es **secuencial**: corregir cuesta turnos completos y tiempo.
+2. El usuario **no ve** lo que el sistema entendió ni puede editarlo, así que el error se nota tarde y genera frustración o abandono.
+
+</details>
+
+<details><summary>10. Define triangulación en la evaluación biométrica y da un ejemplo que vaya más allá de la atención visual.</summary>
+
+**Triangulación:** combinar fuentes o métodos independientes para interpretar el mismo fenómeno y confirmar el hallazgo. **[complemento: el término no aparece en el material]**
+
+Ejemplo: el *eye tracking* muestra que alguien mira 4 s un botón, pero no si es interés o confusión. Se suma **GSR** (activación emocional) y lo que dice al **pensar en voz alta**: mirada larga + pico de GSR + "no sé qué hace esto" = confusión.
+
+</details>
+
+<details><summary>11. Dos ventajas y dos limitaciones de los *synthetic users*.</summary>
+
+**Ventajas:** (1) rapidez y escala, a cualquier hora; (2) bajo costo y disponibles desde un prototipo temprano.
+
+**Limitaciones:** (1) no capturan matices culturales ni emocionales; (2) heredan sesgos del entrenamiento y pueden omitir a usuarios marginados. No reemplazan a usuarios reales y dan una falsa sensación de completitud.
+
+</details>
+
+<details><summary>12. Confirmación implícita y explícita (repetida).</summary>
+
+Igual que la **4**.
+
+</details>
+
+<details><summary>13. En una arquitectura híbrida, ¿qué consultas procesa primero el *Intent Router*?<br>a) Complejas y abiertas · b) Las que requieren RAG · c) Simples y deterministas, como cancelar una orden o ver un envío · d) Las que siempre van al LLM</summary>
+
+**c).**
+
+</details>
+
+<details><summary>14. ¿Qué modelo de rasgos se conoce como Big 5 y qué siglas lo representan?</summary>
+
+**OCEAN:** *Openness* (apertura), *Conscientiousness* (escrupulosidad), *Extraversion* (extroversión), *Agreeableness* (amabilidad) y *Neuroticism* (neuroticismo).
+
+</details>
+
+<details><summary>15. Sobre la memoria conversacional, ¿qué afirmación es correcta?<br>A. La persistente no requiere consideraciones legales · B. La inmediata abarca toda la sesión y la de sesión solo el último turno · C. La persistente debe cumplir GDPR y ser transparente · D. Más memoria, menos costo</summary>
+
+**C.**
+
+</details>
+
+<details><summary>16. Dos limitaciones de los LLM puros que justifican una arquitectura híbrida.</summary>
+
+Dos cualesquiera: **costo** alto a escala, **latencia** de 500 ms a 2 s, respuestas **no deterministas** y **alucinaciones**.
+
+</details>
+
+<details><summary>17 y 18 (2 pts cada una). Entrega del Laboratorio 12 y de la tarea de la lección 13.</summary>
+
+No son de conocimiento: el docente verifica que la tarea se haya entregado a tiempo y bien desarrollada.
+
+</details>
+
+<details><summary>19 (8 pts). Proyecto del curso: a) objetivos logrados y pendientes, b) aporte personal (enumerar), c) tecnologías y métodos.</summary>
+
+**Borrador sacado del README (versión PC04) y de tu documento de aporte; revísalo antes de usarlo.**
+
+**a) CyberDojo:** entrenamiento contra phishing y vishing con ataques simulados por voz y chat.
+- Logrado: PWA en laptop y celular con uso sin conexión; llamadas, sensei y comandos por voz con alternativa en texto y botones; LLM con capa de abstracción; perfil persistente; salas y torneos en tiempo real; diseño emocional de Norman; 0 violaciones en axe; evaluación con usuarios (entregada en PC05).
+- Pendiente: persistencia en PostgreSQL (el plan gratuito de Render borra los datos al reiniciar).
+
+**b) Mi aporte:**
+1. Servidor: API, JWT, salas y torneos por SSE, panel de administración.
+2. Capa LLM con abstracción de proveedores.
+3. Indicador del micrófono con cuatro estados.
+4. Mensajes de error de voz que dicen qué hacer (7 casos).
+5. Envío de la frase apenas termina de hablar.
+6. Botón y ficha del usuario activo.
+7. *Service worker* con red primero y página de diagnóstico del micrófono.
+
+**c)** Node.js, PWA, Web Speech API, JWT, SSE y LLM intercambiables (Anthropic, OpenAI, Gemini, Ollama). Métodos: análisis de *stakeholders*, PACT, requisitos e historias de usuario, matriz de trazabilidad, diagrama C4, pruebas automáticas, axe y pruebas con usuarios.
+
+</details>
+
+---
+
+## 19. Preguntas similares para practicar
+
+<details><summary>S1. ¿Cuál NO es un principio del diseño centrado en el usuario?<br>a) Foco temprano en usuarios y objetivos · b) Medición empírica · c) Diseño iterativo · d) Priorizar la estética visual</summary>
+
+**d).**
+
+</details>
+
+<details><summary>S2. Para la app de tu proyecto, ¿qué datos pondrías en una Persona y de dónde saldrían?</summary>
+
+Nombre, rol, objetivos, habilidades, contexto de uso y frustraciones; salen de entrevistas, observación y cuestionarios a usuarios reales. **[complemento]**
+
+</details>
+
+<details><summary>S3. ¿Qué etapa del pipeline se ejecuta localmente por privacidad?<br>a) ASR en la nube · b) *Wake word* · c) NLG · d) RAG</summary>
+
+**b).**
+
+</details>
+
+<details><summary>S4. El usuario dice "transfiere 500 soles a Ana". ¿Qué confirmación usas y por qué?</summary>
+
+**Explícita**, porque el riesgo es alto: "¿Confirmas transferir 500 soles a Ana?". Se espera un sí claro antes de ejecutar.
+
+</details>
+
+<details><summary>S5. "Te envié la ruta a tu celular" es un ejemplo de:<br>a) *barge-in* · b) *handoff* de voz a pantalla · c) divulgación progresiva · d) *wake word*</summary>
+
+**b).**
+
+</details>
+
+<details><summary>S6. ¿En qué se diferencian RAG y *fine-tuning*, y por qué RAG conviene en una VUI empresarial?</summary>
+
+RAG no cambia los pesos del modelo: inyecta información en cada consulta. Permite actualizar el conocimiento sin reentrenar y citar fuentes.
+
+</details>
+
+<details><summary>S7. Tras preguntar el clima en Arequipa, el usuario dice "¿y mañana?". ¿Qué contexto se usa?</summary>
+
+**Conversacional** (memoria inmediata).
+
+</details>
+
+<details><summary>S8. ¿Cuál SÍ mitiga riesgos de privacidad?<br>a) Guardar el audio indefinidamente · b) *Opt-out* y *logs* anónimos · c) Micrófono activo sin indicador · d) *Voiceprint* sin consentimiento</summary>
+
+**b).**
+
+</details>
+
+<details><summary>S9. El usuario debe dar su dirección por voz. ¿Cómo previenes errores?</summary>
+
+Restringir la entrada ("¿En qué distrito estás?"), ofrecer la última dirección por defecto y validar antes de confirmar.
+
+</details>
+
+<details><summary>S10. ¿Cómo sabrías si alguien se frustra usando un asistente solo de voz (sin pantalla)?</summary>
+
+Triangulando: reintentos y errores en los *logs*, tono de voz o GSR, y entrevista posterior. **[complemento]**
+
+</details>
+
+<details><summary>S11. ¿Cuándo no bastan los usuarios sintéticos y cómo los usarías bien?</summary>
+
+No bastan en accesibilidad, matices culturales o emocionales y decisiones de alto riesgo. Sirven para prefiltrar y luego se valida con usuarios reales.
+
+</details>
+
+<details><summary>S12. En una arquitectura híbrida, "¿qué me recomiendas para una cena romántica?" va a:<br>a) *Intent router* · b) LLM · c) *Wake word* · d) ASR</summary>
+
+**b).**
+
+</details>
+
+<details><summary>S13. Quieres un asistente cálido y paciente. ¿Qué rasgos OCEAN ajustas?</summary>
+
+Amabilidad (*Agreeableness*) alta y neuroticismo bajo. **[complemento]**
+
+</details>
+
+<details><summary>S14. Clasifica la memoria: "los mismos de la vez anterior en esta llamada" y "Hola María, ¿lo de siempre?"</summary>
+
+La primera es **de sesión**; la segunda, **persistente**, y exige GDPR y transparencia.
+
+</details>
+
+<details><summary>S15. Según Wharton, ¿qué situación aplica al seguimiento de pedidos y cuál a una revisión legal muy regulada?</summary>
+
+Pedidos: **1** (IA sola). Legal con regulación estricta: **4** (solo humanos; la IA revisa después).
+
+</details>
+
+<details><summary>S16. Clasifica: prueba en laboratorio, estudio *in the wild* y evaluación heurística.</summary>
+
+Controlada con usuarios, natural con usuarios y sin usuarios, en ese orden.
+
+</details>
+
+<details><summary>S17. Un usuario responde 2, 3 y 4 en el ASQ. Calcula el puntaje. ¿Más alto es mejor?</summary>
+
+(2+3+4)/3 = **3.0**. No: en el ASQ **más bajo es mejor**.
+
+</details>
+
+<details><summary>S18. En una VUI, ¿qué hace que dos comandos sean propensos a error según Fitts adaptado?</summary>
+
+Que suenen parecido: equivale a un **W pequeño** (poca distinción fonética).
+
+</details>
+
+<details><summary>S19. Nombra cuatro derechos del participante en una evaluación.</summary>
+
+Conocer los objetivos, saber qué se hará con los resultados, privacidad y abandonar cuando quiera.
+
+</details>
+
+<details><summary>S20. En cinco líneas: un objetivo logrado y uno pendiente de tu proyecto, tu aporte y cómo lo evaluaste.</summary>
+
+Usa la respuesta 19 como base y agrega una cifra de tu evaluación con usuarios.
+
+</details>
