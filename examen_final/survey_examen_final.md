@@ -1309,122 +1309,202 @@ Fuente: `examen_final/CC451-EF-2026-1.pdf.md`. Es de otro ciclo y sirve para pra
 
 ## 19. Preguntas similares para practicar
 
-<details><summary>S1. ¿Cuál NO es un principio del diseño centrado en el usuario?<br>a) Foco temprano en usuarios y objetivos · b) Medición empírica · c) Diseño iterativo · d) Priorizar la estética visual</summary>
+<br>
 
-**d).**
+<details>
+<summary><b>S1.</b> ¿Cuál NO es un principio del diseño centrado en el usuario?<br>
+&emsp;&emsp;a) Foco temprano en usuarios y objetivos<br>
+&emsp;&emsp;b) Medición empírica<br>
+&emsp;&emsp;c) Diseño iterativo<br>
+&emsp;&emsp;d) Priorizar la estética visual</summary>
 
-</details>
-
-<details><summary>S2. Para la app de tu proyecto, ¿qué datos pondrías en una Persona y de dónde saldrían?</summary>
-
-Nombre, rol, objetivos, habilidades, contexto de uso y frustraciones; salen de entrevistas, observación y cuestionarios a usuarios reales. **[complemento]**
-
-</details>
-
-<details><summary>S3. ¿Qué etapa del pipeline se ejecuta localmente por privacidad?<br>a) ASR en la nube · b) *Wake word* · c) NLG · d) RAG</summary>
-
-**b).**
+> **d).**
 
 </details>
 
-<details><summary>S4. El usuario dice "transfiere 500 soles a Ana". ¿Qué confirmación usas y por qué?</summary>
+<br>
 
-**Explícita**, porque el riesgo es alto: "¿Confirmas transferir 500 soles a Ana?". Se espera un sí claro antes de ejecutar.
+<details>
+<summary><b>S2.</b> Para la app de tu proyecto, ¿qué datos pondrías en una Persona y de dónde saldrían?</summary>
 
-</details>
-
-<details><summary>S5. "Te envié la ruta a tu celular" es un ejemplo de:<br>a) *barge-in* · b) *handoff* de voz a pantalla · c) divulgación progresiva · d) *wake word*</summary>
-
-**b).**
+> Nombre, rol, objetivos, habilidades, contexto de uso y frustraciones; salen de entrevistas, observación y cuestionarios a usuarios reales. **[complemento]**
 
 </details>
 
-<details><summary>S6. ¿En qué se diferencian RAG y *fine-tuning*, y por qué RAG conviene en una VUI empresarial?</summary>
+<br>
 
-RAG no cambia los pesos del modelo: inyecta información en cada consulta. Permite actualizar el conocimiento sin reentrenar y citar fuentes.
+<details>
+<summary><b>S3.</b> ¿Qué etapa del pipeline se ejecuta localmente por privacidad?<br>
+&emsp;&emsp;a) ASR en la nube<br>
+&emsp;&emsp;b) <i>Wake word</i><br>
+&emsp;&emsp;c) NLG<br>
+&emsp;&emsp;d) RAG</summary>
 
-</details>
-
-<details><summary>S7. Tras preguntar el clima en Arequipa, el usuario dice "¿y mañana?". ¿Qué contexto se usa?</summary>
-
-**Conversacional** (memoria inmediata).
-
-</details>
-
-<details><summary>S8. ¿Cuál SÍ mitiga riesgos de privacidad?<br>a) Guardar el audio indefinidamente · b) *Opt-out* y *logs* anónimos · c) Micrófono activo sin indicador · d) *Voiceprint* sin consentimiento</summary>
-
-**b).**
+> **b).**
 
 </details>
 
-<details><summary>S9. El usuario debe dar su dirección por voz. ¿Cómo previenes errores?</summary>
+<br>
 
-Restringir la entrada ("¿En qué distrito estás?"), ofrecer la última dirección por defecto y validar antes de confirmar.
+<details>
+<summary><b>S4.</b> El usuario dice "transfiere 500 soles a Ana". ¿Qué confirmación usas y por qué?</summary>
 
-</details>
-
-<details><summary>S10. ¿Cómo sabrías si alguien se frustra usando un asistente solo de voz (sin pantalla)?</summary>
-
-Triangulando: reintentos y errores en los *logs*, tono de voz o GSR, y entrevista posterior. **[complemento]**
+> **Explícita**, porque el riesgo es alto: "¿Confirmas transferir 500 soles a Ana?". Se espera un sí claro antes de ejecutar.
 
 </details>
 
-<details><summary>S11. ¿Cuándo no bastan los usuarios sintéticos y cómo los usarías bien?</summary>
+<br>
 
-No bastan en accesibilidad, matices culturales o emocionales y decisiones de alto riesgo. Sirven para prefiltrar y luego se valida con usuarios reales.
+<details>
+<summary><b>S5.</b> "Te envié la ruta a tu celular" es un ejemplo de:<br>
+&emsp;&emsp;a) <i>barge-in</i><br>
+&emsp;&emsp;b) <i>handoff</i> de voz a pantalla<br>
+&emsp;&emsp;c) divulgación progresiva<br>
+&emsp;&emsp;d) <i>wake word</i></summary>
 
-</details>
-
-<details><summary>S12. En una arquitectura híbrida, "¿qué me recomiendas para una cena romántica?" va a:<br>a) *Intent router* · b) LLM · c) *Wake word* · d) ASR</summary>
-
-**b).**
-
-</details>
-
-<details><summary>S13. Quieres un asistente cálido y paciente. ¿Qué rasgos OCEAN ajustas?</summary>
-
-Amabilidad (*Agreeableness*) alta y neuroticismo bajo. **[complemento]**
+> **b).**
 
 </details>
 
-<details><summary>S14. Clasifica la memoria: "los mismos de la vez anterior en esta llamada" y "Hola María, ¿lo de siempre?"</summary>
+<br>
 
-La primera es **de sesión**; la segunda, **persistente**, y exige GDPR y transparencia.
+<details>
+<summary><b>S6.</b> ¿En qué se diferencian RAG y <i>fine-tuning</i>, y por qué RAG conviene en una VUI empresarial?</summary>
 
-</details>
-
-<details><summary>S15. Según Wharton, ¿qué situación aplica al seguimiento de pedidos y cuál a una revisión legal muy regulada?</summary>
-
-Pedidos: **1** (IA sola). Legal con regulación estricta: **4** (solo humanos; la IA revisa después).
+> RAG no cambia los pesos del modelo: inyecta información en cada consulta. Permite actualizar el conocimiento sin reentrenar y citar fuentes.
 
 </details>
 
-<details><summary>S16. Clasifica: prueba en laboratorio, estudio *in the wild* y evaluación heurística.</summary>
+<br>
 
-Controlada con usuarios, natural con usuarios y sin usuarios, en ese orden.
+<details>
+<summary><b>S7.</b> Tras preguntar el clima en Arequipa, el usuario dice "¿y mañana?". ¿Qué contexto se usa?</summary>
 
-</details>
-
-<details><summary>S17. Un usuario responde 2, 3 y 4 en el ASQ. Calcula el puntaje. ¿Más alto es mejor?</summary>
-
-(2+3+4)/3 = **3.0**. No: en el ASQ **más bajo es mejor**.
+> **Conversacional** (memoria inmediata).
 
 </details>
 
-<details><summary>S18. En una VUI, ¿qué hace que dos comandos sean propensos a error según Fitts adaptado?</summary>
+<br>
 
-Que suenen parecido: equivale a un **W pequeño** (poca distinción fonética).
+<details>
+<summary><b>S8.</b> ¿Cuál SÍ mitiga riesgos de privacidad?<br>
+&emsp;&emsp;a) Guardar el audio indefinidamente<br>
+&emsp;&emsp;b) <i>Opt-out</i> y <i>logs</i> anónimos<br>
+&emsp;&emsp;c) Micrófono activo sin indicador<br>
+&emsp;&emsp;d) <i>Voiceprint</i> sin consentimiento</summary>
+
+> **b).**
 
 </details>
 
-<details><summary>S19. Nombra cuatro derechos del participante en una evaluación.</summary>
+<br>
 
-Conocer los objetivos, saber qué se hará con los resultados, privacidad y abandonar cuando quiera.
+<details>
+<summary><b>S9.</b> El usuario debe dar su dirección por voz. ¿Cómo previenes errores?</summary>
+
+> Restringir la entrada ("¿En qué distrito estás?"), ofrecer la última dirección por defecto y validar antes de confirmar.
 
 </details>
 
-<details><summary>S20. En cinco líneas: un objetivo logrado y uno pendiente de tu proyecto, tu aporte y cómo lo evaluaste.</summary>
+<br>
 
-Usa la respuesta 19 como base y agrega una cifra de tu evaluación con usuarios.
+<details>
+<summary><b>S10.</b> ¿Cómo sabrías si alguien se frustra usando un asistente solo de voz (sin pantalla)?</summary>
+
+> Triangulando: reintentos y errores en los *logs*, tono de voz o GSR, y entrevista posterior. **[complemento]**
+
+</details>
+
+<br>
+
+<details>
+<summary><b>S11.</b> ¿Cuándo no bastan los usuarios sintéticos y cómo los usarías bien?</summary>
+
+> No bastan en accesibilidad, matices culturales o emocionales y decisiones de alto riesgo. Sirven para prefiltrar y luego se valida con usuarios reales.
+
+</details>
+
+<br>
+
+<details>
+<summary><b>S12.</b> En una arquitectura híbrida, "¿qué me recomiendas para una cena romántica?" va a:<br>
+&emsp;&emsp;a) <i>Intent router</i><br>
+&emsp;&emsp;b) LLM<br>
+&emsp;&emsp;c) <i>Wake word</i><br>
+&emsp;&emsp;d) ASR</summary>
+
+> **b).**
+
+</details>
+
+<br>
+
+<details>
+<summary><b>S13.</b> Quieres un asistente cálido y paciente. ¿Qué rasgos OCEAN ajustas?</summary>
+
+> Amabilidad (*Agreeableness*) alta y neuroticismo bajo. **[complemento]**
+
+</details>
+
+<br>
+
+<details>
+<summary><b>S14.</b> Clasifica la memoria: "los mismos de la vez anterior en esta llamada" y "Hola María, ¿lo de siempre?"</summary>
+
+> La primera es **de sesión**; la segunda, **persistente**, y exige GDPR y transparencia.
+
+</details>
+
+<br>
+
+<details>
+<summary><b>S15.</b> Según Wharton, ¿qué situación aplica al seguimiento de pedidos y cuál a una revisión legal muy regulada?</summary>
+
+> Pedidos: **1** (IA sola). Legal con regulación estricta: **4** (solo humanos; la IA revisa después).
+
+</details>
+
+<br>
+
+<details>
+<summary><b>S16.</b> Clasifica: prueba en laboratorio, estudio <i>in the wild</i> y evaluación heurística.</summary>
+
+> Controlada con usuarios, natural con usuarios y sin usuarios, en ese orden.
+
+</details>
+
+<br>
+
+<details>
+<summary><b>S17.</b> Un usuario responde 2, 3 y 4 en el ASQ. Calcula el puntaje. ¿Más alto es mejor?</summary>
+
+> (2+3+4)/3 = **3.0**. No: en el ASQ **más bajo es mejor**.
+
+</details>
+
+<br>
+
+<details>
+<summary><b>S18.</b> En una VUI, ¿qué hace que dos comandos sean propensos a error según Fitts adaptado?</summary>
+
+> Que suenen parecido: equivale a un **W pequeño** (poca distinción fonética).
+
+</details>
+
+<br>
+
+<details>
+<summary><b>S19.</b> Nombra cuatro derechos del participante en una evaluación.</summary>
+
+> Conocer los objetivos, saber qué se hará con los resultados, privacidad y abandonar cuando quiera.
+
+</details>
+
+<br>
+
+<details>
+<summary><b>S20.</b> En cinco líneas: un objetivo logrado y uno pendiente de tu proyecto, tu aporte y cómo lo evaluaste.</summary>
+
+> Usa la respuesta 19 como base y agrega una cifra de tu evaluación con usuarios.
 
 </details>
