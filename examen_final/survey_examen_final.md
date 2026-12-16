@@ -314,6 +314,24 @@ flowchart TD
 **Arquitectura híbrida** (la solución): lo **tradicional** para flujos transaccionales simples con respuestas exactas y el **LLM** para consultas complejas, quejas y personalización. Ejemplo de la semana 11: "cancelar orden" va al intent router (rápido y barato); "¿qué me recomiendas para una cena romántica?" va al LLM.
 
 El diagrama de la diapositiva 16 (*Hybrid VUI Architecture*, arquitectura VUI híbrida) tiene estas piezas:
+
+```mermaid
+flowchart TD
+    U(["El usuario habla o escribe"]) --> HC{{"Capa de control híbrida"}}
+    HC -->|"flujo simple y transaccional"| T
+    HC -->|"consulta compleja, queja o personalización"| L
+    subgraph T["Gestor de diálogo tradicional"]
+        T1["Reconocer la intención"] --> T2["Llenar los slots"] --> T3["Seguir el estado"]
+    end
+    subgraph L["Pipeline del LLM"]
+        L1["Reconocer y generar el prompt"] --> L2["Comprender el contexto"] --> L3["Generar la respuesta"]
+    end
+    T -.->|"no puede resolver"| F["Respaldo generativo y reparación"]
+    F -.-> L
+    T --> S(["Respuesta por voz o texto"])
+    L --> S
+```
+
 - **Gestor de diálogo tradicional** (*Traditional Dialog Manager*): reconocimiento de intención, llenado de *slots* (los datos del pedido) y seguimiento del estado.
 - **Pipeline del LLM:** reconocimiento y generación del prompt, generación de la respuesta, síntesis y comprensión del contexto.
 - **Capa de control híbrida** (*hybrid control layer*): está en el centro y conecta los dos bloques.
