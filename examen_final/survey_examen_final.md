@@ -933,124 +933,274 @@ Cómo se relaciona con la teoría:
 
 ## 16. Autoevaluación (intenta responder antes de abrir)
 
-<details><summary>1. Nombra las 8 etapas del pipeline VUI moderno y la meta de latencia.</summary>
-Captura y preprocesamiento (AEC, VAD, ruido) → wake word → ASR → NLU → DM + agente LLM → NLG → TTS → reproducción + barge-in. Menos de 700 ms hasta el primer audio, gracias al streaming y la asincronía (productor-consumidor).
+<br>
+
+<details>
+<summary><b>1.</b> Nombra las 8 etapas del pipeline VUI moderno y la meta de latencia.</summary>
+
+> Captura y preprocesamiento (AEC, VAD, ruido) → wake word → ASR → NLU → DM + agente LLM → NLG → TTS → reproducción + barge-in. Menos de 700 ms hasta el primer audio, gracias al streaming y la asincronía (productor-consumidor).
+
 </details>
 
-<details><summary>2. ¿Qué hacen AEC y VAD?</summary>
-AEC cancela el eco, para que el micrófono no capte la voz del propio asistente. VAD detecta cuándo hay voz y cuándo silencio, para segmentar el audio.
+<br>
+
+<details>
+<summary><b>2.</b> ¿Qué hacen AEC y VAD?</summary>
+
+> AEC cancela el eco, para que el micrófono no capte la voz del propio asistente. VAD detecta cuándo hay voz y cuándo silencio, para segmentar el audio.
+
 </details>
 
-<details><summary>3. ¿Por qué no reemplazar todo el pipeline por un solo LLM?</summary>
-Porque los componentes separados dan más control y menor costo. Un LLM puro tiene costo alto a escala, latencia de 500 ms a 2 s, no es determinista y alucina. Por eso se usa una arquitectura híbrida: intents para lo transaccional y LLM para lo complejo.
+<br>
+
+<details>
+<summary><b>3.</b> ¿Por qué no reemplazar todo el pipeline por un solo LLM?</summary>
+
+> Porque los componentes separados dan más control y menor costo. Un LLM puro tiene costo alto a escala, latencia de 500 ms a 2 s, no es determinista y alucina. Por eso se usa una arquitectura híbrida: intents para lo transaccional y LLM para lo complejo.
+
 </details>
 
-<details><summary>4. Diferencia entre intent y slot, con un ejemplo.</summary>
-El intent es qué quiere el usuario (OrderPizza). Los slots o entidades son los detalles (size: grande, topping: pepperoni).
+<br>
+
+<details>
+<summary><b>4.</b> Diferencia entre intent y slot, con un ejemplo.</summary>
+
+> El intent es qué quiere el usuario (OrderPizza). Los slots o entidades son los detalles (size: grande, topping: pepperoni).
+
 </details>
 
-<details><summary>5. ¿Cuándo usar confirmación implícita y cuándo explícita?</summary>
-Implícita con bajo riesgo y alta confianza ("Ok, un helado de chocolate"). Explícita y repetida con alto riesgo o baja confianza ("¿Confirmas cancelar pedido #1234?").
+<br>
+
+<details>
+<summary><b>5.</b> ¿Cuándo usar confirmación implícita y cuándo explícita?</summary>
+
+> Implícita con bajo riesgo y alta confianza ("Ok, un helado de chocolate"). Explícita y repetida con alto riesgo o baja confianza ("¿Confirmas cancelar pedido #1234?").
+
 </details>
 
-<details><summary>6. ¿Por qué en voz es mejor prevenir que corregir? Da tres estrategias.</summary>
-Porque la voz es secuencial: corregir cuesta turnos y genera frustración. Estrategias: defaults inteligentes (última dirección), validación en tiempo real (máximo 10 pizzas) y aclaración proactiva u opciones restringidas ("¿personal, mediana o familiar?").
+<br>
+
+<details>
+<summary><b>6.</b> ¿Por qué en voz es mejor prevenir que corregir? Da tres estrategias.</summary>
+
+> Porque la voz es secuencial: corregir cuesta turnos y genera frustración. Estrategias: defaults inteligentes (última dirección), validación en tiempo real (máximo 10 pizzas) y aclaración proactiva u opciones restringidas ("¿personal, mediana o familiar?").
+
 </details>
 
-<details><summary>7. Tres tipos de memoria conversacional y su costo o riesgo.</summary>
-Inmediata (1 a 5 turnos), de sesión (toda la conversación) y persistente (entre sesiones). Más memoria significa más costo; la persistente exige GDPR (opción de borrar) y transparencia.
+<br>
+
+<details>
+<summary><b>7.</b> Tres tipos de memoria conversacional y su costo o riesgo.</summary>
+
+> Inmediata (1 a 5 turnos), de sesión (toda la conversación) y persistente (entre sesiones). Más memoria significa más costo; la persistente exige GDPR (opción de borrar) y transparencia.
+
 </details>
 
-<details><summary>8. ¿Qué tres tipos de contexto debe aprovechar una VUI?</summary>
-Físico (dónde está, qué hace), conversacional (de qué hablaba, si cambió el tema) y emocional (cómo está, si hay un problema que resolver).
+<br>
+
+<details>
+<summary><b>8.</b> ¿Qué tres tipos de contexto debe aprovechar una VUI?</summary>
+
+> Físico (dónde está, qué hace), conversacional (de qué hablaba, si cambió el tema) y emocional (cómo está, si hay un problema que resolver).
+
 </details>
 
-<details><summary>9. Las tres formas de "cooperar y responder".</summary>
-Si la pregunta es vaga, pedir detalles. Si la respuesta es no, sugerir una alternativa. Dar más de lo esperado, sin soltar toda la información.
+<br>
+
+<details>
+<summary><b>9.</b> Las tres formas de "cooperar y responder".</summary>
+
+> Si la pregunta es vaga, pedir detalles. Si la respuesta es no, sugerir una alternativa. Dar más de lo esperado, sin soltar toda la información.
+
 </details>
 
-<details><summary>10. ¿Qué es el modelo OCEAN y para qué sirve en una VUI?</summary>
-Es el Big Five: apertura, escrupulosidad, extroversión, amabilidad y neuroticismo. Sirve para definir y documentar una personalidad coherente del asistente (guía de voz).
+<br>
+
+<details>
+<summary><b>10.</b> ¿Qué es el modelo OCEAN y para qué sirve en una VUI?</summary>
+
+> Es el Big Five: apertura, escrupulosidad, extroversión, amabilidad y neuroticismo. Sirve para definir y documentar una personalidad coherente del asistente (guía de voz).
+
 </details>
 
-<details><summary>11. Explica el pipeline RAG y dos beneficios.</summary>
-Indexación: fragmentar → embeddings → BD vectorial. Consulta: embeber la pregunta → recuperar los top-k → insertarlos en el prompt → el LLM genera → TTS. Beneficios: actualiza el conocimiento sin reentrenar, cita fuentes, reduce alucinaciones y responde consultas propias de la empresa.
+<br>
+
+<details>
+<summary><b>11.</b> Explica el pipeline RAG y dos beneficios.</summary>
+
+> Indexación: fragmentar → embeddings → BD vectorial. Consulta: embeber la pregunta → recuperar los top-k → insertarlos en el prompt → el LLM genera → TTS. Beneficios: actualiza el conocimiento sin reentrenar, cita fuentes, reduce alucinaciones y responde consultas propias de la empresa.
+
 </details>
 
-<details><summary>12. Un hospital quiere un asistente que responda "¿cuándo es mi última comida antes de la cirugía?". ¿Qué situación de Wharton aplica?</summary>
-Es el ejemplo de la Situación 4: solo humanos (enfermeras), y la IA revisa las transcripciones después para asegurar un asesoramiento coherente. Si fuera un call center con riesgo menor, podría ser la Situación 3 (la IA monitoriza y sugiere en tiempo real).
+<br>
+
+<details>
+<summary><b>12.</b> Un hospital quiere un asistente que responda "¿cuándo es mi última comida antes de la cirugía?". ¿Qué situación de Wharton aplica?</summary>
+
+> Es el ejemplo de la Situación 4: solo humanos (enfermeras), y la IA revisa las transcripciones después para asegurar un asesoramiento coherente. Si fuera un call center con riesgo menor, podría ser la Situación 3 (la IA monitoriza y sugiere en tiempo real).
+
 </details>
 
-<details><summary>13. Cuatro medidas para mitigar los riesgos de la voz como dato biométrico.</summary>
-Cifrar el audio en tránsito y en reposo, mostrar un indicador visual de grabación, permitir el opt-out del almacenamiento, anonimizar los logs, auditar el sesgo del ASR por género y acento, y cumplir GDPR/CCPA y la Ley 29733.
+<br>
+
+<details>
+<summary><b>13.</b> Cuatro medidas para mitigar los riesgos de la voz como dato biométrico.</summary>
+
+> Cifrar el audio en tránsito y en reposo, mostrar un indicador visual de grabación, permitir el opt-out del almacenamiento, anonimizar los logs, auditar el sesgo del ASR por género y acento, y cumplir GDPR/CCPA y la Ley 29733.
+
 </details>
 
-<details><summary>14. Tres tipos de evaluación con una ventaja y una desventaja de cada uno.</summary>
-Controlada con usuarios: medición precisa, pero ambiente artificial. Natural con usuarios: uso real y validez ecológica, pero cara y difícil de conducir. Sin usuarios (expertos o modelos): barata, pero puede pasar por alto problemas impredecibles y aspectos sutiles.
+<br>
+
+<details>
+<summary><b>14.</b> Tres tipos de evaluación con una ventaja y una desventaja de cada uno.</summary>
+
+> Controlada con usuarios: medición precisa, pero ambiente artificial. Natural con usuarios: uso real y validez ecológica, pero cara y difícil de conducir. Sin usuarios (expertos o modelos): barata, pero puede pasar por alto problemas impredecibles y aspectos sutiles.
+
 </details>
 
-<details><summary>15. ¿Qué significa cada letra de DECIDE?</summary>
-Determinar los objetivos, Explorar las preguntas, Escoger (Choose) los métodos, Identificar los problemas prácticos, Decidir cómo tratar la ética, Evaluar, interpretar y presentar los datos.
+<br>
+
+<details>
+<summary><b>15.</b> ¿Qué significa cada letra de DECIDE?</summary>
+
+> Determinar los objetivos, Explorar las preguntas, Escoger (Choose) los métodos, Identificar los problemas prácticos, Decidir cómo tratar la ética, Evaluar, interpretar y presentar los datos.
+
 </details>
 
-<details><summary>16. ¿Qué derechos tiene un participante en una evaluación?</summary>
-Conocer los objetivos, saber qué pasará con los resultados, la privacidad de su información, abandonar cuando quiera y ser tratado con amabilidad. Todo se formaliza con un consentimiento informado.
+<br>
+
+<details>
+<summary><b>16.</b> ¿Qué derechos tiene un participante en una evaluación?</summary>
+
+> Conocer los objetivos, saber qué pasará con los resultados, la privacidad de su información, abandonar cuando quiera y ser tratado con amabilidad. Todo se formaliza con un consentimiento informado.
+
 </details>
 
-<details><summary>17. Diferencia entre confiabilidad, validez y validez ecológica. ¿Qué es el efecto Hawthorne?</summary>
-Confiabilidad: el método da los mismos resultados en otra ocasión. Validez: mide lo que pretende medir. Validez ecológica: el entorno no distorsiona los resultados. Hawthorne: las personas cambian su conducta porque se saben observadas, lo que amenaza la validez ecológica.
+<br>
+
+<details>
+<summary><b>17.</b> Diferencia entre confiabilidad, validez y validez ecológica. ¿Qué es el efecto Hawthorne?</summary>
+
+> Confiabilidad: el método da los mismos resultados en otra ocasión. Validez: mide lo que pretende medir. Validez ecológica: el entorno no distorsiona los resultados. Hawthorne: las personas cambian su conducta porque se saben observadas, lo que amenaza la validez ecológica.
+
 </details>
 
-<details><summary>18. ¿En qué se diferencia un living lab de un laboratorio de usabilidad?</summary>
-El laboratorio de usabilidad es un ambiente controlado (experimentos, observación, entrevistas, cuestionarios). El living lab evalúa el uso cotidiano en un entorno de vida instrumentado (Aware Home, MIT Living Labs), algo que en un laboratorio sería muy difícil.
+<br>
+
+<details>
+<summary><b>18.</b> ¿En qué se diferencia un living lab de un laboratorio de usabilidad?</summary>
+
+> El laboratorio de usabilidad es un ambiente controlado (experimentos, observación, entrevistas, cuestionarios). El living lab evalúa el uso cotidiano en un entorno de vida instrumentado (Aware Home, MIT Living Labs), algo que en un laboratorio sería muy difícil.
+
 </details>
 
-<details><summary>19. Calcula el ASQ si un usuario responde 3, 2 y omite la tercera. ¿Es buena o mala satisfacción?</summary>
-(3+2)/2 = 2.5. En una escala de 1 a 7 donde más bajo es mejor, es una satisfacción buena.
+<br>
+
+<details>
+<summary><b>19.</b> Calcula el ASQ si un usuario responde 3, 2 y omite la tercera. ¿Es buena o mala satisfacción?</summary>
+
+> (3+2)/2 = 2.5. En una escala de 1 a 7 donde más bajo es mejor, es una satisfacción buena.
+
 </details>
 
-<details><summary>20. ¿Qué ítems forman cada subescala del PSSUQ v3 y cuáles son los valores de referencia?</summary>
-SYSUSE: 1–6 (2.80). INFOQUAL: 7–12 (3.02). INTERQUAL: 13–15 (2.49). General: 1–16 (2.82). El cuestionario PDF del curso pone INTERQUAL como 13–16: mencionar la diferencia.
+<br>
+
+<details>
+<summary><b>20.</b> ¿Qué ítems forman cada subescala del PSSUQ v3 y cuáles son los valores de referencia?</summary>
+
+> SYSUSE: 1–6 (2.80). INFOQUAL: 7–12 (3.02). INTERQUAL: 13–15 (2.49). General: 1–16 (2.82). El cuestionario PDF del curso pone INTERQUAL como 13–16: mencionar la diferencia.
+
 </details>
 
-<details><summary>21. ¿Qué mide la efectividad y qué mide la eficiencia en el Lab13?</summary>
-Efectividad: la tasa de finalización (completadas / intentos) y el número de errores. Eficiencia: el tiempo en segundos para completar la tarea, por participante y promedio.
+<br>
+
+<details>
+<summary><b>21.</b> ¿Qué mide la efectividad y qué mide la eficiencia en el Lab13?</summary>
+
+> Efectividad: la tasa de finalización (completadas / intentos) y el número de errores. Eficiencia: el tiempo en segundos para completar la tarea, por participante y promedio.
+
 </details>
 
-<details><summary>22. Describe el proceso híbrido de evaluación IA + humano.</summary>
-Pre-filtrado con IA (UIGenie, ChatGPT-Vision) → revisión humana que descarta falsos positivos y aporta matices culturales y emocionales → recálculo de la severidad ponderado por impacto, frecuencia, riesgo de dominio y confianza del modelo.
+<br>
+
+<details>
+<summary><b>22.</b> Describe el proceso híbrido de evaluación IA + humano.</summary>
+
+> Pre-filtrado con IA (UIGenie, ChatGPT-Vision) → revisión humana que descarta falsos positivos y aporta matices culturales y emocionales → recálculo de la severidad ponderado por impacto, frecuencia, riesgo de dominio y confianza del modelo.
+
 </details>
 
-<details><summary>23. ¿Qué significan D y W de la ley de Fitts en una interfaz de voz? ¿Qué implica para el diseño?</summary>
-D es la distancia semántica entre comandos; W, la claridad y distinción fonética del comando. Implica usar comandos que no suenen parecido (W grande) para reducir errores y tiempo.
+<br>
+
+<details>
+<summary><b>23.</b> ¿Qué significan D y W de la ley de Fitts en una interfaz de voz? ¿Qué implica para el diseño?</summary>
+
+> D es la distancia semántica entre comandos; W, la claridad y distinción fonética del comando. Implica usar comandos que no suenen parecido (W grande) para reducir errores y tiempo.
+
 </details>
 
-<details><summary>24. ¿Por qué axe-core no basta para evaluar la accesibilidad?</summary>
-Porque detecta cerca del 40 % de los problemas, los comunes. Hace falta una validación experta con NVDA (orden de foco, control por voz, navegación por switch) para los elementos dinámicos, y asistencia con IA para el contenido (texto alternativo) y el cumplimiento de WCAG 2.2 y EAA.
+<br>
+
+<details>
+<summary><b>24.</b> ¿Por qué axe-core no basta para evaluar la accesibilidad?</summary>
+
+> Porque detecta cerca del 40 % de los problemas, los comunes. Hace falta una validación experta con NVDA (orden de foco, control por voz, navegación por switch) para los elementos dinámicos, y asistencia con IA para el contenido (texto alternativo) y el cumplimiento de WCAG 2.2 y EAA.
+
 </details>
 
-<details><summary>25. Nombra tres riesgos de evaluar la UX con IA.</summary>
-Una falsa sensación de completitud (por eso la auditoría es obligatoria), la dependencia excesiva que anula el pensamiento crítico de los juniors, la IA que ignora matices culturales, el sesgo de entrenamiento que omite a usuarios marginados y el riesgo de propiedad intelectual en los fixes sugeridos.
+<br>
+
+<details>
+<summary><b>25.</b> Nombra tres riesgos de evaluar la UX con IA.</summary>
+
+> Una falsa sensación de completitud (por eso la auditoría es obligatoria), la dependencia excesiva que anula el pensamiento crítico de los juniors, la IA que ignora matices culturales, el sesgo de entrenamiento que omite a usuarios marginados y el riesgo de propiedad intelectual en los fixes sugeridos.
+
 </details>
 
-<details><summary>26. ¿Qué tres preguntas de visibilidad hay que revisar en una interfaz con IA?</summary>
-¿El usuario nota que puede actuar con la IA? (indicador de escritura, Regenerar). ¿Entiende las respuestas ambiguas? (citar la fuente, aclaraciones). ¿Reconoce el éxito parcial? (progreso, resultados parciales).
+<br>
+
+<details>
+<summary><b>26.</b> ¿Qué tres preguntas de visibilidad hay que revisar en una interfaz con IA?</summary>
+
+> ¿El usuario nota que puede actuar con la IA? (indicador de escritura, Regenerar). ¿Entiende las respuestas ambiguas? (citar la fuente, aclaraciones). ¿Reconoce el éxito parcial? (progreso, resultados parciales).
+
 </details>
 
-<details><summary>27. En SmartPizza, ¿qué función implementa cada principio?</summary>
-Personalidad: SYSTEM_PROMPT. Progressive disclosure: bienvenida en main(). Confirmaciones: check_confirmation_needed(). Prevención: validate_order_input(). Memoria: get_llm_response() con 5 turnos y session state. Multimodalidad: render_multimodal_menu() con st.columns y st.metric.
+<br>
+
+<details>
+<summary><b>27.</b> En SmartPizza, ¿qué función implementa cada principio?</summary>
+
+> Personalidad: SYSTEM_PROMPT. Progressive disclosure: bienvenida en main(). Confirmaciones: check_confirmation_needed(). Prevención: validate_order_input(). Memoria: get_llm_response() con 5 turnos y session state. Multimodalidad: render_multimodal_menu() con st.columns y st.metric.
+
 </details>
 
-<details><summary>28. ¿Qué es el prompt chaining del Lab12 y para qué sirve?</summary>
-Es inyectar contexto adicional al system prompt en cada turno (saludar → pedir detalles → resolver o escalar). Mantiene un flujo estructurado y coherente sin depender solo del historial del modelo.
+<br>
+
+<details>
+<summary><b>28.</b> ¿Qué es el prompt chaining del Lab12 y para qué sirve?</summary>
+
+> Es inyectar contexto adicional al system prompt en cada turno (saludar → pedir detalles → resolver o escalar). Mantiene un flujo estructurado y coherente sin depender solo del historial del modelo.
+
 </details>
 
-<details><summary>29. ¿Qué métricas propone la semana 11 para el testing conversacional y cómo se clasifican los fallos?</summary>
-Tasa de éxito de la tarea, tiempo promedio, turnos por diálogo y satisfacción después de la llamada, más A/B de las frases de confirmación. Los fallos se clasifican en ASR, NLU o lógica, y se priorizan.
+<br>
+
+<details>
+<summary><b>29.</b> ¿Qué métricas propone la semana 11 para el testing conversacional y cómo se clasifican los fallos?</summary>
+
+> Tasa de éxito de la tarea, tiempo promedio, turnos por diálogo y satisfacción después de la llamada, más A/B de las frases de confirmación. Los fallos se clasifican en ASR, NLU o lógica, y se priorizan.
+
 </details>
 
-<details><summary>30. Resultados del caso Pizza Express.</summary>
-La orden bajó de 4 min a 90 s, 95 % de comprensión, 78 % de éxito sin humano y 30 % de ahorro operativo. Arquitectura: Whisper → intent router → dialog manager, y lo abierto va a GPT-4 con RAG sobre el menú.
+<br>
+
+<details>
+<summary><b>30.</b> Resultados del caso Pizza Express.</summary>
+
+> La orden bajó de 4 min a 90 s, 95 % de comprensión, 78 % de éxito sin humano y 30 % de ahorro operativo. Arquitectura: Whisper → intent router → dialog manager, y lo abierto va a GPT-4 con RAG sobre el menú.
+
 </details>
 
 ---
